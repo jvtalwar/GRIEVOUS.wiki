@@ -1,3 +1,4 @@
  - [Home](https://github.com/jvtalwar/GRIEVOUS/wiki)
  - [Installation](https://github.com/jvtalwar/GRIEVOUS/wiki/Installation)
  - [Usage and Tutorial](https://github.com/jvtalwar/GRIEVOUS/wiki/Usage-and-Tutorial)
+ - (https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
