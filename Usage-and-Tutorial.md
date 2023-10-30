@@ -1,13 +1,12 @@
 With installation out of the way, we can proceed to usage! Here we provide an overview of how `grievous` works (at a high-level) and comprehensive tutorial on how to use it. This section can be broken down into the following including: 
 
- - GRIEVOUS: The Method Behind the Madness 
+ - GRIEVOUS: The Method Behind The Madness 
  - Tutorial Overview: SNP Lords Are Our Speciality 
- - Data Preprocessing and Formatting
+ - Data Preprocessing And Formatting
  - Realignment (including PLINK file realignment) 
  - Merge
  - Intersect
- - So what do I do now...
-
+ - So What Do I Do Now?
 
 Eager to get started and/or don't have time to peruse the documentation? A summary of all `grievous` commands can be found in your terminal with `grievous -h`. Specifically this will display all available command line options and their functions in the GRIEVOUS framework:
 
