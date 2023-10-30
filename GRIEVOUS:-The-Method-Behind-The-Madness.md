@@ -1,8 +1,10 @@
 ## Defining The Problem: Guaranteeing Cross Dataset Variant Orientation Consistency 
 
+Sound like a load of waffle? I whole-heartedly agree. Let's take a look below to observe the problem in action.
+
 <img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Opposite_Orientations.png">
 
-Sound like a load of waffle? I whole-heartedly agree. 
+
 
 
 Let me attempt to  
@@ -13,4 +15,4 @@ Tableau/Rosetta Stone
 
 ## GRIEVOUS: Database
 
-![Database](https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Dictionary.png)
+<img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Dictionary.png" width = 350>
