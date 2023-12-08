@@ -1,6 +1,7 @@
 With installation out of the way, we can proceed to usage! Here we provide an overview of how `grievous` works (at a high-level) and comprehensive tutorial on how to use it. This section can be broken down into the following including: 
 
- - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness) 
+ - [The Problem: Standardizing Variant Indices and Orientation](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness) 
+ - GRIEVOUS: The Method Behind The Madness
  - Tutorial Overview: SNP Lords Are Our Speciality 
  - Data Preprocessing And Formatting
  - Realignment (including PLINK file realignment) 
