@@ -7,7 +7,9 @@ Welcome to (the) grievous documentation, wookie (okay fine... wiki)!  Here among
 - Lightsabers - not quite yet
 ```
 
-Together, master and apprentice we shall restore order to the galaxy. *Shall we begin?* (If you are lost perhaps looking to your right would be helpful... but if that's the case then man are we off to a poor start...)
+Together, master and apprentice we shall restore order to the galaxy. *Shall we begin?* 
+ 
+ -If you are lost perhaps looking to your right would be helpful... but if that's the case then man are we off to a poor start...
 
 
 
