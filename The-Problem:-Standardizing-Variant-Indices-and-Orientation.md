@@ -10,21 +10,12 @@ Certain SNPs common to both cohort 1 and cohort 2 define their REF and ALT allel
 
 Okay so now (hopefully) you comprehend the importance of guaranteeing consistent variant orientation between your datasets. Orientation though is only half of the problem. We also need to worry about variant recovery.
 
-Unsystematic variant indexing standards serve as another barrier, blocking our path to genomic enlightenment. In the above figure, note that cohort 1 and cohort 2 use different indices, or IDs for their variants. Specifically, cohort 1 utilizes a colon separated format (CHR:POS:REF:ALT) while cohort 2 utilizes rsIDs. Why is this a problem? Well 
+Unsystematic variant indexing standards serve as another barrier in the path to genomic enlightenment. In the above figure, note that cohort 1 and cohort 2 use different indices, or IDs for their variants. Specifically, cohort 1 utilizes a colon separated format (CHR:POS:REF:ALT) while cohort 2 utilizes rsIDs. Why is this a problem? Well let me answer your question with another question. If two different datasets index their variants differently, how do you identify the full set of variants common to both datasets? Naïve recovery by common index here will return an empty set, as neither cohort shares a common index. 
 
-However, perhaps you've also noticed the blue arrows in the above illustration with the message **DIVERGENT INDEXING**. 
+Well, what if we convert cohort 2's indexing to follow the convention of cohort 1 (i.e., switch from rsID to CHR:POS:REF:ALT)? We would fail to recover all variants that exist in opposite orientations in each dataset, due to the discrepant ordering of REF:ALT in each index. Indexing and orientation are inextricably linked with one another, and neither issue can be solved without jointly addressing the other. 
 
-Curious as to what is happening here and how it can obfuscate your  
+With two cohorts, you could manually search and rigorously check all the ways things can go awry and waste an ungodly amount of time in the process (and potentially still miss a few things), but now imagine you have summary statistics and eight cohorts all of which might have their own unique orientations and IDs. Good luck…   
 
+Throughout my graduate studies problems in variant indexing and orientation consistency have persistently plagued me, and the continual realization of all the unique ways things can blow up in your face and the time lost trying to rectify these issues, has frustrated me beyond belief. For the mental wellfare of graduate students and more generally researchers globally, and to rescue thousands of man hours, I felt a new approach was needed. Something that could identify and rectify all the ways things could go wrong. Something precise. Something undaunted. Something ruthless. But most importantly something automated. Enter [GRIEVOUS](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)...
 
-(despite your best efforts to harmonize variant orientations)
-
-
-
-Still lost? Perhaps I'll let Chris Tucker and Jackie Chan explain: https://www.youtube.com/watch?v=y9VNpjlZdrs
-
-Tableau/Rosetta Stone 
-
-## GRIEVOUS: Database
-
-<img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Dictionary.png" width = 350>
+Still lost? Perhaps this eloquent explanation by Chris Tucker and Jackie Chan will be conducive to your comprehension: https://www.youtube.com/watch?v=y9VNpjlZdrs
