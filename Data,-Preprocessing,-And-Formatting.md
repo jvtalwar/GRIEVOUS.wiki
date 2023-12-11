@@ -19,8 +19,11 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
  1) Summary Statistics (**MuSSFtafar**): 
  - Files:
 <img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Files.png">
+
  - Example SSF-Subset:<br>
+
 <img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/UniqueSSFChrom.png" width = 380>
+
  - For your summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection in `grievous realign`. The key takeaway is that your summary statistics must be at the chromosomal resolution, and that your chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the Chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
 
 
