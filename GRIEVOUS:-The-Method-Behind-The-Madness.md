@@ -10,14 +10,16 @@ GRIEVOUS operates on a flexible internal database, backed by a GRIEVOUS indexing
 
 Imagine, if you will, the GRIEVOUS database as a variant Rosetta Stone. Each dataset for which you desire to align has its own unique indexing and orientation language we must demystify and subsequently homogenize. The GRIEVOUS database is the medium by which we achieve this. For each dataset, prior to updating the database with all novel biallelic SNPs, we construct forward and reverse GRIEVOUS indices for all biallelic SNP candidates in our dataset. We then can query the database and ask whether a SNP exists and if so, if it conforms to the database orientation, or exists in the reverse orientation. All SNPs that exist in the GRIEVOUS database reverse orientation must necessitate reorientation then as they diverge from the orientation of all prior GRIEVOUS aligned datasets. 
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Orient_01.png" width = 450></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Orient_01.png" width = 560></p>
 
 Note the final step, _Validate Variant Not In Database_. For all novel SNPs (i.e., those SNPs that do not exist in the GRIEVOUS database in either the forward or the reverse orientation), we must assert that they do not exist in the database by CHR and POS. If any do, then we must necessarily remove them from both our dataset biallelic SNP set and novel biallelic set before database addition. Why? Well in such a case we have datasets for which SNPs are reporting different alleles, and thus fundamentally different information. For example:
                  
  - **GRIEVOUS Database**: 7   15753   C   T 
  - **Dataset**:           7   15753   G   A
 
+The iterative nature of database alignment and update ensures that all biallelic SNPs for any given genomic dataset _t_, upon GRIEVOUS realignment, will align in both index and orientation with all previous _t-1_ GRIEVOUS aligned datasets. 
 
+GRIEVOUS allows for the creation of multiple databases if desired by you, the user, to allow for organizational clarity and parallelizability when working on multiple projects, all of which might not necessitate dataset consistency with one another. Unsure of what this means? Don't worry about it for now, hopefully it will become clearer as your progress through your GRIEVOUS training in the tutorial.
 
 
 
