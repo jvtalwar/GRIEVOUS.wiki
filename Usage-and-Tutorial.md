@@ -4,9 +4,9 @@ With installation out of the way, we can proceed to usage! Here we provide an ov
  - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
  - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
  - [Data, Preprocessing, And Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
- - Realignment (including PLINK file realignment) 
- - Merge
- - Intersect
+ - Variant Reorientation and Realignment: grievous realign 
+ - From CHR to Composite: grievous merge
+ - Identifying the Maximal Common SNP Subset: grievous intersect
  - So What Do I Do Now?
 
 Eager to get started and/or don't have time to peruse the documentation? A summary of all `grievous` commands can be found in your terminal with `grievous -h`. Specifically this will display all available command line options and their functions in the GRIEVOUS framework:
