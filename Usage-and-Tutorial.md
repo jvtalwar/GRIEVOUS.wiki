@@ -4,7 +4,7 @@ With installation out of the way, we can proceed to usage! Here we provide an ov
  - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
  - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
  - [Data, Preprocessing, And Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
- - Variant Reorientation and Realignment: grievous realign 
+ - [Variant Reorientation and Realignment: grievous realign](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign) 
  - From CHR to Composite: grievous merge
  - Identifying the Maximal Common SNP Subset: grievous intersect
  - So What Do I Do Now?
