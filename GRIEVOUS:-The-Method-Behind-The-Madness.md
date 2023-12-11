@@ -15,7 +15,7 @@ Imagine, if you will, the GRIEVOUS database as a variant Rosetta Stone. Each dat
 Note the final step, _Validate Variant Not In Database_. For all novel SNPs (i.e., those SNPs that do not exist in the GRIEVOUS database in either the forward or the reverse orientation), we must assert that they do not exist in the database by CHR and POS. If any do, then we must necessarily remove them from both our dataset biallelic SNP set and novel biallelic set before database addition. Why? Well in such a case we have datasets for which SNPs are reporting different alleles, and thus fundamentally different information. For example:
                  
  - **GRIEVOUS Database**: 7   15753   C   T 
- - **Dataset**:           7   15753   G   A
+ - **Dataset**:           7   15753   G   A  <-- Diverges from database in alleles and thus cannot be added to database
 
 The iterative nature of database alignment and update ensures that all biallelic SNPs for any given genomic dataset _t_, upon GRIEVOUS realignment, will align in both index and orientation with all previous _t-1_ GRIEVOUS aligned datasets. 
 
