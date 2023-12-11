@@ -42,7 +42,7 @@ If after verification, you notice that your one or more of your datasets of inte
 
 ### Ensure Strand Orientation Consistency:
 
-Again, similar to GWAS and PRS data quality control, it is also necessary that all datasets of interest are oriented to the same strand. Most bioinformatics applications require variants to be on the reference strand. If different datasets are defined according to different strands, it will necessarily interfere with the allowable alleles at each position in a GRIEVOUS database. Moreover, it complicates the orientation of palindromic/ambiguous SNPs. To validate strand consistency, we recommend employing strand-flipping tools such as (snpflip)[https://github.com/biocore-ntnu/snpflip].
+Again, similar to GWAS and PRS data quality control, it is also necessary that all datasets of interest are oriented to the same strand. Most bioinformatics applications require variants to be on the reference strand. If different datasets are defined according to different strands, it will necessarily interfere with the allowable alleles at each position in a GRIEVOUS database. Moreover, it complicates the orientation of palindromic/ambiguous SNPs. To validate strand consistency, we recommend employing strand-flipping tools such as [snpflip](https://github.com/biocore-ntnu/snpflip).
 
 
 ## Formatting:
