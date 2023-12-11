@@ -23,7 +23,7 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/UniqueSSFChrom.png" width = 390></p>
 
- - For your summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection in `grievous realign`. The key takeaway is that your summary statistics must be at the chromosomal resolution, and that your chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the Chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
+ - For your summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection in `grievous realign`. The key takeaway is that your summary statistics must be at the chromosomal resolution, and that your chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the Chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. When formatting and partitioning your summary statistic data, **ensure the effect allele is defined as the ALT allele**. This is needed to correctly orient effect sizes when variants exist in the reverse orientation in a database. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
 
 
  2) Genotype Dataset 1 (**Tatooine**) and Genotype Dataset 2 (**Utapau**):
@@ -35,16 +35,30 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
 
 ### Ensure Genome Assembly Consistency:
 
-It is essential that you validate that the reference assembly used for all your datasets of interest is consistent. Different genome assemblies (e.g., GRCh37 vs. GRCh38) can return different positions for the same variants, which in turn would bypass the guarantee provided by the GRIEVOUS database. 
+Similar to GWAS and PRS data quality control, it is essential that you validate that the reference assembly used for all your datasets of interest is consistent. Different genome assemblies (e.g., GRCh37 vs. GRCh38) can return different positions for the same variants, which in turn would bypass the guarantee provided by the GRIEVOUS database. 
 
 If after verification, you notice that your one or more of your datasets of interest were aligned (or in the case of summary statistics defined) to different reference genomes, use [LiftOver](https://genome.ucsc.edu/cgi-bin/hgLiftOver) to bring these divergent datasets to the same reference build.
  - For example usage, you might find [this page](https://genome.sph.umich.edu/wiki/LiftOver) helpful  
 
 ### Ensure Strand Orientation Consistency:
 
-Finally, you 
+Again, similar to GWAS and PRS data quality control, it is also necessary that all datasets of interest are oriented to the same strand. Most bioinformatics applications require variants to be on the reference strand. If different datasets are defined according to different strands, it will necessarily interfere with the allowable alleles at each position in a GRIEVOUS database. Moreover, it complicates the orientation of palindromic/ambiguous SNPs. To validate strand consistency, we recommend employing strand-flipping tools such as (snpflip)[https://github.com/biocore-ntnu/snpflip].
 
 
 ## Formatting:
 
-- what is expected as headers for each file
+Okay now with preprocessing out of the way, we can discuss formatting. GRIEVOUS defines an internal standard for metadata stored by both pvars and ssfs (or in other words the columnar labels in your file). At minimum, any pvar file needs information relating to: 1) Chromosome (CHR) 2) Position (POS) 3) the dataset defined index (ID) 4) Reference Allele (REF) 5) Alternate Allele (ALT). Similarly, any ssf file requires the same 5 fields and also a 6th field: 6) Effect size (BETA).
+
+The expectation of column fields for input data for GRIEVOUS are defined above in parentheses. For convenience we list them below as well. It is not essential that all files follow the exact GRIEVOUS standard. Users are allowed to provide a mapping file that informs GRIEVOUS how to translate file specific standards to GRIEVOUS standards during `grievous realign`. Speaking of `grievous realign` I think it's just about that time! 
+
+
+| Column Information  | GRIEVOUS Standard |
+| ------------- | ------------- |
+| Chromosome  | CHR  |
+| Position  | POS  |
+| Dataset Index  | ID  |
+| Reference Allele  | REF |
+| Alternate Allele  | ALT |
+| Effect Size*  | BETA  |
+
+*= required for ssf files only
