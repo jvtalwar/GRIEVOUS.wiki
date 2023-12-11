@@ -20,7 +20,7 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
  - Files:
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Files.png"></p>
 
- - Example SSF-Subset:<br>
+ - Example SSF-Subset (Not all columns included):<br>
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/UniqueSSFChrom.png" width = 390></p>
 
