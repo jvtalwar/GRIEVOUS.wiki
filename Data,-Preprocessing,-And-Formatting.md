@@ -17,26 +17,33 @@ Notice each dataset is defined by the parent directory here, not the individual 
 Okay now with our datasets and paths defined we need to ensure 2 things. First, that our files are at the chromosomal resolution. Second, that our genotype files are in the correct format (i.e., PLINK2 binary format). Let's take a look at what our files for each dataset should look like:
 
  1) Summary Statistics (**MuSSFtafar**): 
- - Files:
+
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Files.png"></p>
 
- - Example SSF-Subset (Not all columns included):<br>
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/UniqueSSFChrom.png" width = 390></p>
 
  - For your summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection in `grievous realign`. The key takeaway is that your summary statistics must be at the chromosomal resolution, and that your chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the Chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
 
 
- 2) Genotype Dataset 1 (Tatooine) and Genotype Dataset 2 (Utapau):
+ 2) Genotype Dataset 1 (**Tatooine**) and Genotype Dataset 2 (**Utapau**):
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GenoFilesOrganization.png"></p>
- - Note both genotype datasets are in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and are at the chromosomal-resolution. Similar to SSFs, it is required that your chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your pvar files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we urge you to consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
-  - Don't know where to look? Well for chromosome-level resolution, you may find the `--chr` flag helpful.
-  - Similarly for PLINK2 binary conversion you likely will find the `--make-pgen` flag suits your purpose.
 
+  - Note both genotype datasets are in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and are at the chromosomal-resolution. Similar to SSFs, it is required that your chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your pvar files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we urge you to consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
+    - Don't know where to look? Well for chromosome-level resolution, you may find the `--chr` flag helpful.
+    - Similarly for PLINK2 binary conversion you likely will find the `--make-pgen` flag suits your purpose.
 
+### Ensure Genome Assembly Consistency:
 
-- ensure genome assembly consistency
-- ensure strand orientation
+It is essential that you validate that the reference assembly used for all your datasets of interest is consistent. Different genome assemblies (e.g., GRCh37 vs. GRCh38) can return different positions for the same variants, which in turn would bypass the guarantee provided by the GRIEVOUS database. 
+
+If after verification, you notice that your one or more of your datasets of interest were aligned (or in the case of summary statistics defined) to different reference genomes, use [LiftOver](https://genome.ucsc.edu/cgi-bin/hgLiftOver) to bring these divergent datasets to the same reference build.
+ - For example usage, you might find [this page](https://genome.sph.umich.edu/wiki/LiftOver) helpful  
+
+### Ensure Strand Orientation Consistency:
+
+Finally, you 
+
 
 ## Formatting:
 
