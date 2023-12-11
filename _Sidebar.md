@@ -6,3 +6,4 @@
    - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
    - [Data, Preprocessing, and Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
    - [Variant Reorientation and Realignment: grievous realign](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign)
+     - [grievous realign: Usage and Arguments Explained]()
