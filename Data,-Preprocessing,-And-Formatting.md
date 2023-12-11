@@ -4,9 +4,9 @@ GRIEVOUS works on an arbitrary number of datasets (i.e., however many you need t
 
 Okay with the preamble out of the way let's define our datasets and their path's on our compute platform:
 
- - 1) Summary Statistics: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/MuSSFtafar`
- - 2) Genotype File 1: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau`
- - 3) Genotype File 2: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Tatooine`
+ - 1. Summary Statistics: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/MuSSFtafar`
+ - 2. Genotype File 1: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Tatooine`
+ - 3. Genotype File 2: `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau`
 
 Notice each dataset is defined by the parent directory here, not the individual files.
 
