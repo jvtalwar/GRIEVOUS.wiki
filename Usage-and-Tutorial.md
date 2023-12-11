@@ -3,7 +3,7 @@ With installation out of the way, we can proceed to usage! Here we provide an ov
  - [The Problem: Standardizing Variant Indices and Orientation](https://github.com/jvtalwar/GRIEVOUS/wiki/The-Problem:-Standardizing-Variant-Indices-and-Orientation) 
  - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
  - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
- - Data Preprocessing And Formatting
+ - [Data, Preprocessing, And Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
  - Realignment (including PLINK file realignment) 
  - Merge
  - Intersect
