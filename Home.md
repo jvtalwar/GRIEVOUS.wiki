@@ -1,3 +1,4 @@
+![GRIEVOUS_Reading_Documentation](https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS.png)
 
 Welcome to (the) grievous documentation, wookie (okay fine... wiki)!  Here amongst these hallowed archives you will find everything you might need for releasing `grievous` on the galaxy of disordered variants. What might you find here?
  
