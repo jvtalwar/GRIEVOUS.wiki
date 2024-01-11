@@ -1,4 +1,4 @@
-![GRIEVOUS_Reading_Documentation](https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS.png)
+<p align="center"><img src="[imgs/GRIEVOUS.png](https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS.png)" width = 350></p>
 
 Welcome to (the) grievous documentation, wookie (okay fine... wiki)!  Here amongst these hallowed archives you will find everything you might need for releasing `grievous` on the galaxy of disordered variants. What might you find here?
  
@@ -11,6 +11,8 @@ Welcome to (the) grievous documentation, wookie (okay fine... wiki)!  Here among
 Together, master and apprentice we shall restore order to the galaxy. *Shall we begin?* 
  
  - If you are lost perhaps looking to your right would be helpful... but if that's the case then man are we off to a poor start...
+
+
 
 
 
