@@ -2,7 +2,7 @@ So how do we get about the insidious problem of guaranteeing consistent feature 
 
 ## GRIEVOUS: The Database
 
-<img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Dictionary.png" width = 350>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Dictionary.png" width = 350></p>
 
 Variant indexing and orientation may be inextricably linked, but what if we aim to handle both at the same time? This is the fundamental tenet upon which GRIEVOUS was constructed. Abstract enough? Great, but for those looking for a tad more detail let me attempt to provide some contextualization.
 
