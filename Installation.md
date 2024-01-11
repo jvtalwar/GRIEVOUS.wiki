@@ -15,3 +15,5 @@ pip install -e .
 ```
 
 Remember only a SNP deals in absolutes. Do what you must.
+
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/GRIEVOUS%20Light%20Saber%20retracted.png" width = 350></p>
