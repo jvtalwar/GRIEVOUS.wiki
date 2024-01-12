@@ -9,5 +9,7 @@ Given that we have 3 genomic datasets of interest to orient and align, we must r
 ## Summary Statistics:
 
 To begin ...
+- Mention starting here as ensures all intersected variants will be oriented in the direction of our summary statistics.
+- First need to highlight that not all grievous standards are set - need a mapping file (or to rename our columns). Show the mapping file
 
 ## Genotype realignment files with PLINK2
