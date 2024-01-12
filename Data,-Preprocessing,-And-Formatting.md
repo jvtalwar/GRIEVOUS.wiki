@@ -1,6 +1,6 @@
 ## Data: Welcome to the Outer Rim
 
-GRIEVOUS works on an arbitrary number of datasets (i.e., however many you need to align it will handle) **n**, but for the basis of the GRIEVOUS tutorial let's assume your **n = 3**. Specifically, let's assume you are attempting to consistently index and orient variants for one set of summary statistics and two different genotype datasets relating to the autoinflammatory condition sarcoidosis. GRIEVOUS can handle operating on a single modality (i.e., only on genotype datasets, or only summary statistics) if desired, but to highlight the full usage the tutorial will walk-through the mixed modality case.
+GRIEVOUS works on an arbitrary number of datasets **n** (i.e., GRIEVOUS handles dataset homogenization for however many datasets you require), but for the basis of the GRIEVOUS tutorial let's assume your **n = 3**. Specifically, let's assume you are attempting to consistently index and orient variants for one set of summary statistics and two different genotype datasets relating to the autoinflammatory condition sarcoidosis. GRIEVOUS can handle operating on a single modality (i.e., only on genotype datasets, or only summary statistics) if desired, but to highlight the full usage the tutorial will walk-through the mixed modality case.
 
 Okay with the preamble out of the way let's define our datasets and their path's on our compute platform:
 
@@ -14,7 +14,7 @@ Notice each dataset is defined by the parent directory here, not the individual 
 
 ### Partition Files to the Chromosomal-Level And Conversion to PLINK2 binaries.
 
-Okay now with our datasets and paths defined we need to ensure 2 things. First, that our files are at the chromosomal resolution. Second, that our genotype files are in the correct format (i.e., PLINK2 binary format). Let's take a look at what our files for each dataset should look like:
+Okay now with our datasets and paths defined we need to ensure two things. First, that our files are defined at the chromosomal resolution. Second, that our **genotype** files are in the correct format (i.e., PLINK2 binary format). Let's take a look at what the files for each dataset should look like:
 
  1) Summary Statistics (**MuSSFtafar**): 
 
@@ -23,13 +23,13 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/UniqueSSFChrom.png" width = 390></p>
 
- - For your summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection in `grievous realign`. The key takeaway is that your summary statistics must be at the chromosomal resolution, and that your chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the Chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. When formatting and partitioning your summary statistic data, **ensure the effect allele is defined as the ALT allele**. This is needed to correctly orient effect sizes when variants exist in the reverse orientation in a database. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
+ - For summary statistics, the .ssf extension is not mandatory, it just allows for automatic file detection by `grievous realign`. The key takeaway is that summary statistics must be defined at the chromosomal resolution, and that the chromosomal index must be in the set of {1-22, X, Y, MT} as previously mentioned, with no more than one chromosome found per chromosomal file (**Note:** the above file is an example and not a full SSF, it is solely meant to illustrate that for any given .ssf file the chromosomal level column is the same). Given the heterogeneity in which summary statistics are provided, we sadly cannot provide you with an automatic parser for SSF file splitting. When formatting and partitioning your summary statistic data, **ensure the effect allele is defined as the ALT allele**. This is needed to correctly orient effect sizes when variants exist in the reverse orientation in a database. If you are unsure of how to begin though, feel free to reach out, or perhaps ask your favorite LLM of choice (e.g., GPT-4, Gemini, etc.).
 
 
  2) Genotype Dataset 1 (**Tatooine**) and Genotype Dataset 2 (**Utapau**):
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GenoFilesOrganization.png"></p>
 
-  - Note both genotype datasets are in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and are at the chromosomal-resolution. Similar to SSFs, it is required that your chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your pvar files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we suggest you consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
+  - Note both genotype datasets are in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and are defined at a chromosome-level resolution. Similar to SSFs, it is required that the chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your pvar files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we suggest you consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
     - Don't know where to look? Well for chromosome-level resolution, you may find the `--chr` flag helpful.
     - Similarly for PLINK2 binary conversion you likely will find the `--make-pgen` flag suits your purpose.
 
@@ -37,7 +37,7 @@ Okay now with our datasets and paths defined we need to ensure 2 things. First, 
 
 Similar to GWAS and PRS data quality control, it is essential that you validate that the reference assembly used for all your datasets of interest is consistent. Different genome assemblies (e.g., GRCh37 vs. GRCh38) can return different positions for the same variants, which in turn would bypass the guarantee provided by the GRIEVOUS database. 
 
-If after verification, you notice that your one or more of your datasets of interest were aligned (or in the case of summary statistics defined) to different reference genomes, use [LiftOver](https://genome.ucsc.edu/cgi-bin/hgLiftOver) to bring these divergent datasets to the same reference build.
+If after verification, you notice that one or more of your datasets of interest were aligned (or in the case of summary statistics defined) to different reference genomes, use [LiftOver](https://genome.ucsc.edu/cgi-bin/hgLiftOver) to bring these divergent datasets to the same reference build.
  - For example usage, you might find [this page](https://genome.sph.umich.edu/wiki/LiftOver) helpful  
 
 ### Ensure Strand Orientation Consistency:
