@@ -12,7 +12,7 @@ Notice each dataset is defined by the parent directory here, not the individual 
 
 ## Preprocessing:
 
-### Partition Files to the Chromosomal-Level And Conversion to PLINK2 binaries.
+### Partition Files to the Chromosomal-Level and Conversion to PLINK2 binaries.
 
 Okay now with our datasets and paths defined we need to ensure two things. First, that our files are defined at the chromosomal resolution. Second, that our **genotype** files are in the correct format (i.e., PLINK2 binary format). Let's take a look at what the files for each dataset should look like:
 
