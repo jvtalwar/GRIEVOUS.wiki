@@ -14,3 +14,5 @@ To begin ...
 - Mention that don't need file-type flag as automatic detection can resolve from extension. If extension is not in set {pvar, ssf} will need to use this flag.
 
 ## Genotype realignment files with PLINK2
+
+Add separate page with note on instances of rsID duplication and discrepant alleles - the importance of --set-all-var-ids.
