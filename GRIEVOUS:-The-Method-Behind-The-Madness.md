@@ -17,7 +17,7 @@ Note the final step, _Validate Variant Not In Database_. For all novel SNPs (i.e
  - **GRIEVOUS Database**: 7   15753   C   T 
  - **Dataset**:           7   15753   G   A  &#8592; Diverges from database in alleles and thus cannot be added to database
 
-The iterative nature of database alignment and update ensures that all biallelic SNPs for any _t_^{th} given genomic dataset, upon GRIEVOUS realignment, will align in both index and orientation with all previous _t-1_ GRIEVOUS aligned datasets. 
+The iterative nature of database alignment and update ensures that all biallelic SNPs for any _t_$^{th}$ given genomic dataset, upon GRIEVOUS realignment, will align in both index and orientation with all previous _t-1_ GRIEVOUS aligned datasets. 
 
 GRIEVOUS allows for the creation of multiple databases if desired by you, the user, to allow for organizational clarity and parallelizability when working on multiple projects, all of which might not necessitate dataset consistency with one another. Unsure of what this means? Don't worry about it for now, hopefully it will become clearer as your progress through your GRIEVOUS training in the tutorial.
 
