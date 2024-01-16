@@ -18,7 +18,7 @@ Hmmm, close but no cigar. We have all the necessary information in our chromosom
 
 A GRIEVOUS mapping file is a white-space delimited file with two elements per line: 1) The original column name that diverges from the GRIEVOUS expected format 2) the corresponding GRIEVOUS formatted column name. Let's create the following GRIEVOUS mapping file for our SSF at `~/GRIEVOUS_Tutorial/ssfMapping.txt`.   
 
-```text
+```
 SNP_ID   ID
 ```
 
