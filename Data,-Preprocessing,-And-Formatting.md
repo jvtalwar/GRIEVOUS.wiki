@@ -1,6 +1,6 @@
 ## Data: Welcome to the Outer Rim
 
-GRIEVOUS works on an arbitrary number of datasets **n** (i.e., GRIEVOUS handles dataset homogenization for however many datasets you require), but for the basis of the GRIEVOUS tutorial let's assume your **n = 3**. Specifically, let's assume you are attempting to consistently index and orient variants for one set of summary statistics and two different genotype datasets relating to the autoinflammatory condition sarcoidosis. GRIEVOUS can handle operating on a single modality (i.e., only on genotype datasets, or only summary statistics) if desired, but to highlight the full usage the tutorial will walk-through the mixed modality case.
+GRIEVOUS works on an arbitrary number of datasets **n** (i.e., GRIEVOUS handles dataset homogenization for however many datasets you require), but for the basis of the GRIEVOUS tutorial let's assume your **n = 3**. Specifically, let's assume you are attempting to consistently index and orient variants for one set of summary statistics and two different genotype datasets relating to the autoinflammatory condition sarcoidosis. GRIEVOUS can handle operating on a single modality (i.e., only on genotype datasets, or only summary statistics) if desired, but to highlight the full usage, the tutorial will walk-through the mixed modality case.
 
 Okay with the preamble out of the way let's define our datasets and their path's on our compute platform:
 
