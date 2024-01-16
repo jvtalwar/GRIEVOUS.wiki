@@ -53,7 +53,7 @@ To fully utilize the set of GRIEVOUS recovered variants across datasets, we stro
 | 9 | 87531 | rs635987 | CT | CA |
 | 9 | 87531 | rs635987 | T | A |
 
-In such a case, the unequal duplicate ID will cause plink2 to raise issues come allele reorientation to the GRIEVOUS specified realignment standard (the reasoning for this ties to how plink2 stores and allows users to remove duplicates). The following command serves as one way to convert your IDs to chromosome and position-based IDs (specifically, the GRIEVOUS standard) for a particular set of chromosome-level pfiles: 
+In such a case, the unequal duplicate ID will cause plink2 to raise issues come allele reorientation to the GRIEVOUS specified realignment standard even though this is a valid biallelic variant (the reasoning for this ties to how plink2 stores and allows users to remove duplicates). The following template script serves as one way to convert your IDs to chromosome and position-based IDs (specifically, the GRIEVOUS standard) for a particular set of chromosome-level pfiles: 
 
  ```bash
 currentChrom=3 
