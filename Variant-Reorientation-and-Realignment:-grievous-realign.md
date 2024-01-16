@@ -171,4 +171,4 @@ The above script can be broken down into 3 steps:
 3. **Variant Re-indexing:** Finally, after having reoriented our variants, we need to convert the dataset index/ID to the GRIEVOUS indexing standard. This can be done with `--update-name`. In this step we also included [--max-alleles 2](https://www.cog-genomics.org/plink/2.0/filter#min_alleles) to remove multiallelic variants from the final set of PLINK2 binary files (though this is not necessary).
 
 
-With that we can move on to the next step: [grievous merge](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge).
+With that we can move on to the next step on the path to GRIEVOUS enlightenment: [grievous merge](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge).
