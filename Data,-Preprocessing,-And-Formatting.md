@@ -44,6 +44,24 @@ If after verification, you notice that one or more of your datasets of interest 
 
 Again, similar to GWAS and PRS data quality control, it is also necessary that all datasets of interest are oriented to the same strand. Most bioinformatics applications require variants to be on the reference strand. If different datasets are defined according to different strands, it will necessarily interfere with the allowable alleles at each position in a GRIEVOUS database. Moreover, it complicates the orientation of palindromic/ambiguous SNPs. To validate strand consistency, we recommend employing strand-flipping tools such as [snpflip](https://github.com/biocore-ntnu/snpflip).
 
+### Reformat Genotype Dataset IDs (Optional, but Strongly Recommended):
+
+To fully utilize the set of GRIEVOUS recovered variants across datasets, we strongly recommend investigating the nature of your genotype dataset IDs (this is not needed for SSFs). If your genotype dataset uses rsIDs at all, we advise converting to chromosome- and position-based IDs. While GRIEVOUS will handle any ID format seamlessly, plink2 may not be able to update the needed realignment for variants with unequal duplicate IDs. For example consider the following case 
+
+| CHR  | POS | ID | REF | ALT |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| 9 | 87531 | rs635987 | CT | CA |
+| 9 | 87531 | rs635987 | T | A |
+
+In such a case, the unequal duplicate ID will cause plink2 to raise issues come allele reorientation to the GRIEVOUS specified realignment standard (the reasoning for this ties to how plink2 stores and allows users to remove duplicates). The following command serves as one way to convert your IDs to chromosome and position-based IDs (specifically, the GRIEVOUS standard) for a particular set of chromosome-level pfiles: 
+
+ ```bash
+currentChrom=3 
+basePath=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau
+plink2 --pfile $basePath/chr$currentChrom --make-pgen --set-all-var-ids @:#:\$r:\$a --new-id-max-allele-len 1000 --out $basePath/chr$currentChrom.resetIDs
+```
+
+To better understand the mechanisms behind this reformatting command we refer you to the relevant [Plink2 documentation](https://www.cog-genomics.org/plink/2.0/data). To better understand the nature of this problem, we refer you to the following discussions regarding handling variant duplication with responses by plink2's creator: 1) [Duplicate Variant IDs Issue](https://www.biostars.org/p/392780/) 2) [Duplicate Variant IDs](https://groups.google.com/g/plink2-users/c/GVqKRvTiF4w) 
 
 ## Formatting:
 
