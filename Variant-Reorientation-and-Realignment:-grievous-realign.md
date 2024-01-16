@@ -56,11 +56,45 @@ Some key points to note:
 
 ## Genotype Datasets:
 
-Upon completion of `grievous realign` for our SSFs, we can proceed to `grievous realign`ing our genotype datasets. Similarly to our SSF, we need to ensure that our pvars align with [GRIEVOUS' columnar expectations](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#formatting).
+Upon completion of `grievous realign` for our SSFs, we can proceed to `grievous realign`-ing our genotype datasets. Similarly to our SSF, we need to ensure that our pvars align with [GRIEVOUS' columnar expectations](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#formatting).
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Pvar_Grievous_Standard_Divergence.png" width = 690></p>
 
+Like our SSF, we have all the necessary information in our chromosome-level pvars, but one of our columns (#CHROM) diverges from the GRIEVOUS formatting standard. Let's go ahead and create a GRIEVOUS mapping file for our pvars at `~/GRIEVOUS_Tutorial/pvarMapping.txt`. 
+
+```
+#CHROM  CHR
+```
+
+Great! Now with our pvar mapping file in hand we can go ahead and realign our genotype datasets with GRIEVOUS. However, before we do, notice the pesky header/leading lines. Classically, these can often cause issues upon file loading given their variability in length and format between files. Rather than manually strip these headers from all of our pvar files, we can pass in a set of `--comment_characters, -c` to GRIEVOUS. Given these characters GRIEVOUS will interpret all continuous leading lines starting with these characters as comments and proceed accordingly. Okay now with that critical piece of information in hand, now we can go ahead and `grievous realign` our genotype datasets! 
+
+#### Genotype Dataset 1 (**Tatooine**)
+
+```bash
+#! /bin/bash
+# ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
+
+source activate ~/miniconda3/envs/Base # <-- activate the environment in which grievous is installed
+
+database=Tutorial_Sarcoidosis # <-- specify our grievous database; note this matches the defined database used for SSF grievous realign-ment!
+
+start_time=$SECONDS # track script run time (optional)
+
+#Parallelization (Slurm); Modify according to workflow of choice
+chroms=(1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 X)
+currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
+
+currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Tatooine/chr$currentChrom.pvar # <-- define chromosomal-level pvar to be grievous realigned 
+writePath=~/GRIEVOUS_Tutorial/grievousRealigned/Tatooine # <-- define write path directory (ensure this directory has been created first) 
+mappingFile=~/GRIEVOUS_Tutorial/pvarMapping.txt # <-- define a mapping file that 'translates' current divergent columns to the grievous standard (if needed)
+
+grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all -c "##"
+
+elapsed=$(( SECONDS - start_time ))
+eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
+```
+
+#### Genotype Dataset 2 (**Utapau**)
 
 ## Genotype realignment files with PLINK2
 
-Add separate page with note on instances of rsID duplication and discrepant alleles - the importance of --set-all-var-ids.
