@@ -164,6 +164,8 @@ eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$ela
 ```
 
 The above script can be broken down into 3 steps:
-1. **Managing Duplicates:**
-2. *Variant Reorientation:**
-3. *Variant Re-indexing:**
+1. **Managing Duplicates:** As briefly mentioned in [Preprocessing](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#reformat-genotype-dataset-ids-optional-but-strongly-recommended), we need to manage duplicate IDs in the original file. Without this step, PLINK2 will error out come variant reorientation time (unless you are lucky enough that there are no duplicate IDs in any of your original genotype datasets). 
+
+If you skipped the [Reformat Genotype Dataset IDs](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#reformat-genotype-dataset-ids-optional-but-strongly-recommended), and duplicate non-unique IDs exist in your dataset, you **cannot** use '--rmdup force-first'. The reason for this is that if a GRIEVOUS identified valid biallelic variant is not the first ID instance in the original file, the wrong variant will be selected which will lead to errors during variant reorientation of the PLINK2 binary files. To fix this you can either go back and [Reformat Genotype Dataset IDs](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#reformat-genotype-dataset-ids-optional-but-strongly-recommended), and re-run `grievous realign` on the genotype dataset of interest, or less desirably, exclude all non-unique IDs with '--rmdup exclude-mismatch'. If desired, PLINK2's documentation for managing duplicate variants can be found [here](https://www.cog-genomics.org/plink/2.0/filter#rm_dup).
+2. **Variant Reorientation:**
+3. **Variant Re-indexing:**
