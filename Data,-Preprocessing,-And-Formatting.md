@@ -46,7 +46,7 @@ Again, similar to GWAS and PRS data quality control, it is also necessary that a
 
 ### Reformat Genotype Dataset IDs (Optional, but Strongly Recommended):
 
-To fully utilize the set of GRIEVOUS recovered variants across datasets, we strongly recommend investigating the nature of your genotype dataset IDs (this is not needed for SSFs). If your genotype dataset uses rsIDs at all, we advise converting to chromosome- and position-based IDs. While GRIEVOUS will handle any ID format seamlessly, plink2 may not be able to update the needed realignment for variants with unequal duplicate IDs. For example consider the following case 
+To fully utilize the set of GRIEVOUS recovered variants across datasets, we strongly recommend investigating the nature of your genotype dataset IDs (this is not needed for SSFs). If your genotype dataset uses rsIDs at all, we advise converting to chromosome- and position-based IDs. While GRIEVOUS will handle any ID format seamlessly, plink2 may not be able to update the needed realignment for variants with unequal duplicate IDs. For example consider the following case: 
 
 | CHR  | POS | ID | REF | ALT |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
