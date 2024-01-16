@@ -1,5 +1,7 @@
 After all datasets of interest have been `grievous realign`-ed ...
 
+- Add and describe the flags...
+
 ```bash
 #! /bin/bash
 # ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
