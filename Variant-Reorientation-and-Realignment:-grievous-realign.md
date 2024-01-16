@@ -39,7 +39,7 @@ chroms=(1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 X)
 currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
 
 currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/MuSSFtafar/chr$currentChrom.ssf # <-- define chromosomal-level SSF to be grievous realigned  
-writePath=~/GRIEVOUS_Tutorial/grievousRealigned/SSF # <-- define write path directory (ensure this directory has been created first) 
+writePath=~/GRIEVOUS_Tutorial/grievousRealigned/MuSSFtafar # <-- define write path directory (ensure this directory has been created first) 
 mappingFile=~/GRIEVOUS_Tutorial/ssfMapping.txt # <-- define our mapping file that 'translates' current divergent columns to the grievous standard (if needed)
 
 grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all
