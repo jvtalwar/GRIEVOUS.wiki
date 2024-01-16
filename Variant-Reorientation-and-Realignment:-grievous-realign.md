@@ -94,7 +94,36 @@ elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
 ```
 
+Similar to our SSFs, observe that we didn't pass in `--file-type pvar` here (though we could have if we desired). As our file ended with a .pvar extension, GRIEVOUS was able to automatically proceed. However, if your pvar files do not have this extension, ensure then that you pass in `--file-type pvar` when running `grievous realign`.
+
 #### Genotype Dataset 2 (**Utapau**)
+
+Upon completion of `grievous realign` we can proceed with our final (genotype) dataset. Our sample/template script is more or less the same as it was for genotype dataset 1, but no one likes a quitter. Let's be comprehensive and peer into the realignment galaxy:
+
+```bash
+#! /bin/bash
+# ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
+
+source activate ~/miniconda3/envs/Base # <-- activate the environment in which grievous is installed
+
+database=Tutorial_Sarcoidosis # <-- specify our grievous database; note this matches the defined database used for both SSF and genotype dataset 1 (Tatooine) grievous realign-ment!
+
+start_time=$SECONDS # track script run time (optional)
+
+#Parallelization (Slurm); Modify according to workflow of choice
+chroms=(1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 X)
+currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
+
+currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau/chr$currentChrom.pvar # <-- define chromosomal-level pvar to be grievous realigned 
+writePath=~/GRIEVOUS_Tutorial/grievousRealigned/Utapau # <-- define write path directory (ensure this directory has been created first) 
+mappingFile=~/GRIEVOUS_Tutorial/pvarMapping.txt # <-- define a mapping file that 'translates' current divergent columns to the grievous standard (if needed)
+
+grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all -c "##" 
+
+elapsed=$(( SECONDS - start_time ))
+eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
+```
+
 
 ## Genotype realignment files with PLINK2
 
