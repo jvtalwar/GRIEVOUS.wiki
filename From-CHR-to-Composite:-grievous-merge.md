@@ -2,6 +2,7 @@ After all datasets of interest have been `grievous realign`-ed ...
 
 - Add and describe the flags...
 - Briefly describe the reasoning and what it does (i.e., merge reports to a composite level summary, and for case of SSF merge into one composite SSF).
+- Highlight a single file usage and then transition to a parallelizable script form
 
 ```bash
 #! /bin/bash
