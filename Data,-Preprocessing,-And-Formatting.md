@@ -61,7 +61,7 @@ basePath=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau
 plink2 --pfile $basePath/chr$currentChrom --make-pgen --set-all-var-ids @:#:\$r:\$a --new-id-max-allele-len 1000 --out $basePath/chr$currentChrom.resetIDs
 ```
 
-To better understand the mechanisms behind this reformatting command we refer you to the relevant [Plink2 documentation](https://www.cog-genomics.org/plink/2.0/data). To better understand the nature of this problem, we refer you to the following discussions regarding handling variant duplication issues with responses by plink2's creator in accordance with this step: 1) [Duplicate Variant IDs Issue](https://www.biostars.org/p/392780/) 2) [Duplicate Variant IDs](https://groups.google.com/g/plink2-users/c/GVqKRvTiF4w) 
+To better understand the mechanisms behind this reformatting command we refer you to the relevant [Plink2 documentation](https://www.cog-genomics.org/plink/2.0/data). To better understand the nature of this problem, we refer you to the following discussions regarding handling variant duplication issues with responses by plink2's creator in accordance with this step: 1) [Duplicate Variant IDs Issue](https://www.biostars.org/p/392780/) 2) [Duplicate Variant IDs](https://groups.google.com/g/plink2-users/c/GVqKRvTiF4w).
 
 ## Formatting:
 
