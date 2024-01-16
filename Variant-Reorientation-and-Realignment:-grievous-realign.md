@@ -98,7 +98,7 @@ Similar to our SSFs, observe that we didn't pass in `--file-type pvar` here (tho
 
 #### Genotype Dataset 2 (**Utapau**)
 
-Upon completion of `grievous realign` we can proceed with our final (genotype) dataset. Our sample/template script is more or less the same as it was for genotype dataset 1, but no one likes a quitter. Let's be comprehensive and peer into the realignment galaxy:
+Upon completion of `grievous realign` we can proceed with our final (genotype) dataset. Our sample/template script is more or less the same as it was for genotype dataset 1, but no one likes a quitter. Let's be comprehensive and peer one last time into GRIEVOUS' realignment galaxy:
 
 ```bash
 #! /bin/bash
@@ -123,7 +123,6 @@ grievous realign --file $currentFile --database $database -w $writePath --mappin
 elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
 ```
-
 
 ## Genotype realignment files with PLINK2
 
