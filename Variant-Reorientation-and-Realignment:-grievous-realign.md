@@ -14,9 +14,14 @@ Okay, now with the reasoning for starting with our SSF out of the way, we need t
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Grievous_Standard_Divergence.png" width = 690></p>
 
+Hmmm, close but no cigar. We have all the necessary information in our chromosome-level SSFs, but one of our columns (SNP_ID) diverges from the GRIEVOUS formatting standard. There are two general solutions to the problem of discrepant column names: 1) We change column names from the current format to the GRIEVOUS format for all our chromosome-level SSFs (this seems inconvenient) or 2) we provide grievous a mapping file to translate divergent columns. Let's go with option 2.
 
+A GRIEVOUS mapping file is a white-space delimited file with two elements per line: 1) The original column name that diverges from the GRIEVOUS expected format 2) the corresponding GRIEVOUS formatted column name. Let's create the following GRIEVOUS mapping file for our SSF at `~/GRIEVOUS_Tutorial/ssfMapping.txt`.   
 
-- Mention starting here as ensures all intersected variants will be oriented in the direction of our summary statistics.
+```text
+SNP_ID   ID
+```
+
 - First need to highlight that not all grievous standards are set - need a mapping file (or to rename our columns). Show the mapping file
 - Mention that don't need file-type flag as automatic detection can resolve from extension. If extension is not in set {pvar, ssf} will need to use this flag.
 
