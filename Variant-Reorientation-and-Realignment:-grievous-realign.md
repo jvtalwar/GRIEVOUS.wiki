@@ -51,8 +51,8 @@ eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$ela
 Some key points to note:
 1.  Observe that we didn't pass in `--file-type ssf` here (though we could have if we desired). As our file ended with a .ssf extension, GRIEVOUS was able to automatically proceed. However, if your SSF files do not have this extension, ensure then that you pass in `--file-type ssf` when running `grievous realign`
 2.  We are running `grievous realign` in verbose mode. This is recommended as it will provide a detailed log of your `grievous realign` run.
-3.  We are also employing the `--return_all` flag. This will ensure that the full SSF is returned, as opposed to the GRIEVOUS dataset standard subset. Note that any column information outside of the GRIEVOUS dataset standard subset (e.g., MAF) dependent on allele orientation may be incorrect upon realignment for flipped alleles and is on the user to correct upon completion of `grievous realign`. 
-* As this is the first dataset we are aligning though to a new GRIEVOUS database, we do not need to worry about this as all variants will be added in their current orientation.
+3.  We are also employing the `--return_all` flag. This will ensure that the full SSF is returned, as opposed to the GRIEVOUS dataset standard subset. Note that any column information outside of the GRIEVOUS dataset standard subset (e.g., MAF) dependent on allele orientation may be incorrect upon realignment for flipped alleles and is on the user to correct upon completion of `grievous realign`.  
+   - As this is the first dataset we are aligning though to a new GRIEVOUS database, we do not need to worry about this. All variants will be added in their dataset orientation.
 
 
 ## Genotype realignment files with PLINK2
