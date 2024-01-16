@@ -2,7 +2,7 @@ Orientation and recovery... these are the banes of anyone who works with variant
 
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/MAF_Divergence.png"></p>
  
-Uh oh, the dreaded **V** phenomenon! MAF should generally be expected to follow Y = X relationship (i.e., fall around the dotted line), but observing a clear subset of variants exhibiting a Y = 1-X relationship is strongly suggestive that certain variants exist in opposing variant orientations across your datasets. Why is this happening? Well let's take a look:
+Uh oh, the dreaded **V** phenomenon! MAF should generally be expected to follow a Y = X relationship (i.e., fall around the dotted line), but observing a clear subset of variants exhibiting a Y = 1-X relationship is strongly suggestive that certain variants exist in opposing variant orientations across your datasets. Why is this happening? Well let's take a look:
 
 <img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Opposite_Orientations.png">
 
