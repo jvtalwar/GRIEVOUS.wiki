@@ -18,4 +18,4 @@ With two cohorts, you could manually search and rigorously check all the ways th
 
 Throughout my graduate studies, problems in variant indexing and orientation consistency have persistently plagued me, and the continual realization of all the unique ways things can blow up in your face, coupled with the time lost trying to rectify these issues, has frustrated me beyond belief. For the mental welfare of graduate students and more generally researchers globally, and to rescue thousands of man hours, I felt a new approach was needed. Something that could identify and rectify all the ways things could go wrong. Something precise. Something undaunted. Something ruthless. But most importantly something automated. Enter [GRIEVOUS](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)...
 
-Still lost? Perhaps this eloquent explanation by Chris Tucker and Jackie Chan will be conducive to your comprehension: https://www.youtube.com/watch?v=y9VNpjlZdrs
+Still lost? Perhaps [this eloquent explanation](https://www.youtube.com/watch?v=y9VNpjlZdrs) by Chris Tucker and Jackie Chan will be conducive to your comprehension. 
