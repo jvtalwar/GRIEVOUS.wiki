@@ -22,8 +22,38 @@ A GRIEVOUS mapping file is a white-space delimited file with two elements per li
 SNP_ID   ID
 ```
 
-- First need to highlight that not all grievous standards are set - need a mapping file (or to rename our columns). Show the mapping file
-- Mention that don't need file-type flag as automatic detection can resolve from extension. If extension is not in set {pvar, ssf} will need to use this flag.
+Now with our mapping file in hand we can go ahead and realign our SSF with GRIEVOUS! 
+
+```bash
+#! /bin/bash
+# ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
+
+source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate the environment in which grievous is installed 
+
+database=Tutorial_Sarcoidosis # <-- define our grievous database
+
+start_time=$SECONDS # track script run time (optional)
+
+#Parallelization (Slurm); Modify according to workflow of choice
+chroms=(1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 X)
+currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
+
+currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/MuSSFtafar/chr$currentChrom.ssf # <-- define chromosomal-level SSF to be grievous realigned  
+writePath=~/GRIEVOUS_Tutorial/grievousRealigned/SSF # <-- define write path directory (ensure this directory has been created first) 
+mappingFile=~/GRIEVOUS_Tutorial/ssfMapping.txt # <-- define our mapping file that 'translates' current divergent columns to the grievous standard (if needed)
+
+grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all
+
+elapsed=$(( SECONDS - start_time ))
+eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
+```
+
+Some key points to note:
+1.  Observe that we didn't pass in `--file-type ssf` here (though we could have if we desired). As our file ended with a .ssf extension, GRIEVOUS was able to automatically proceed. However, if your SSF files do not have this extension, ensure then that you pass in `--file-type ssf` when running `grievous realign`
+2.  We are running `grievous realign` in verbose mode. This is recommended as it will provide a detailed log of your `grievous realign` run.
+3.  We are also employing the `--return_all` flag. This will ensure that the full SSF is returned, as opposed to the GRIEVOUS dataset standard subset. Note that any column information outside of the GRIEVOUS dataset standard subset (e.g., MAF) dependent on allele orientation may be incorrect upon realignment for flipped alleles and is on the user to correct upon completion of `grievous realign`. 
+ - As this is the first dataset we are aligning though to a new GRIEVOUS database, we do not need to worry about this as all variants will be added in their current orientation.
+
 
 ## Genotype realignment files with PLINK2
 
