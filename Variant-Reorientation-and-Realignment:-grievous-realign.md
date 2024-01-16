@@ -74,7 +74,7 @@ Great! Now with our pvar mapping file in hand we can go ahead and realign our ge
 #! /bin/bash
 # ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
 
-source activate ~/miniconda3/envs/Base # <-- activate the environment in which grievous is installed
+source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate the environment in which grievous is installed
 
 database=Tutorial_Sarcoidosis # <-- specify our grievous database; note this matches the defined database used for SSF grievous realign-ment!
 
@@ -104,7 +104,7 @@ Upon completion of `grievous realign` we can proceed with our final (genotype) d
 #! /bin/bash
 # ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
 
-source activate ~/miniconda3/envs/Base # <-- activate the environment in which grievous is installed
+source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate the environment in which grievous is installed
 
 database=Tutorial_Sarcoidosis # <-- specify our grievous database; note this matches the defined database used for both SSF and genotype dataset 1 (Tatooine) grievous realign-ment!
 
