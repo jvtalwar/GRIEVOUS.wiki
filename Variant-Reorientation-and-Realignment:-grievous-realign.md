@@ -58,7 +58,7 @@ Some key points to note:
 
 Upon completion of `grievous realign` for our SSFs, we can proceed to `grievous realign`ing our genotype datasets. Similarly to our SSF, we need to ensure that our pvars align with [GRIEVOUS' columnar expectations](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#formatting).
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Pvar_Grievous_Standard_Divergence.png" width = 490></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Pvar_Grievous_Standard_Divergence.png" width = 690></p>
 
 
 ## Genotype realignment files with PLINK2
