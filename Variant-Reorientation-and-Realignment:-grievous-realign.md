@@ -12,7 +12,7 @@ Let's begin with our summary statistics file (SSF). By starting with our SSF, th
 
 Okay, now with the reasoning for starting with our SSF out of the way, we need to verify that our SSFs align with [GRIEVOUS' columnar expectations](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#formatting). Let's take a look at our SSF again:
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Grievous_Standard_Divergence.png" width = 390></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/SSF_Grievous_Standard_Divergence.png" width = 690></p>
 
 
 
