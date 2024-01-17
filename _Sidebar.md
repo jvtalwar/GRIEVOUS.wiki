@@ -8,3 +8,4 @@
    - [Variant Reorientation and Realignment: grievous realign](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign)
      - [grievous realign: Usage and Arguments Explained](https://github.com/jvtalwar/GRIEVOUS/wiki/grievous-realign:-Usage-and-Arguments-Explained)
    - [From CHR to Composite: grievous merge](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge)
+   - [Identifying the Maximal Common SNP Subset: grievous intersect](https://github.com/jvtalwar/GRIEVOUS/wiki/Identifying-the-Maximal-Common-SNP-Subset:-grievous-intersect)
