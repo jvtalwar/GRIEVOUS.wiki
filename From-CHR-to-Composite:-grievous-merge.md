@@ -3,17 +3,18 @@ With `grievous realign`-ment complete, we can proceed to `grievous merge`. GRIEV
 ## grievous merge: Usage and Arguments 
 
 ```
-grievous merge --aligned_files PATH_TO_COMPLETED_GRIEVOUS_REALIGNED_WRITE_PATH [--update_id]
+grievous merge --aligned_files PATH_TO_COMPLETED_GRIEVOUS_REALIGN_DIRECTORY [--update_id]
 ```
+ - The `--aligned_files, -a` flag in conjunction with a path to a (completed) GRIEVOUS realignment directory directs GRIEVOUS to the relevant directory to merge files. This flag must be passed in when running `grievous merge`. 
+ - `--update_id, -u` is an optional flag pertaining to the replacement of the original IDs with GRIEVOUS' realignment IDs during merged SSF generation. Without this flag, the merged SSF will retain its original dataset IDs under the ID column, and will be indexed with the GRIEVOUS realigned IDs. This flag functions with SSF GRIEVOUS realigned directories. It has no effect on pvar GRIEVOUS realigned directories.
+
+## Navigating the Nebula: `grievous merge` in action: 
 
 
 
 
 
-3 sections: 
 
-
-Merge at a glance, including detailed description of flags
 Merge script
 After all datasets of interest have been `grievous realign`-ed ...
 
