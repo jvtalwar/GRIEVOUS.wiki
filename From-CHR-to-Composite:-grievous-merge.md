@@ -1,8 +1,27 @@
+With `grievous realign`-ment complete, we can proceed to `grievous merge`. GRIEVOUS' `merge` command efficiently consolidates chromosome-level reports into cohesive dataset-level summaries, specifically highlighting all identified biallelic and inverted/flipped SNPs resulting from the GRIEVOUS realignment process. `grievous merge` also consolidates all `grievous realign`-ed chromosome-level SSFs into a single dataset-level file. Succinctly, `grievous merge` **merges** chromosome-level reports to composite reports (ALL_BiallelicSNPs.tsv, ALL_FlippedSNPs.tsv), and **merges** GRIEVOUS realigned and formatted chromosome-level SSFs into a composite comprehensive SSF (MergedSSF.ssf).
+
+## grievous merge: Usage and Arguments 
+
+```
+grievous merge --aligned_files PATH_TO_COMPLETED_GRIEVOUS_REALIGNED_WRITE_PATH [--update_id]
+```
+
+
+
+
+
+3 sections: 
+
+
+Merge at a glance, including detailed description of flags
+Merge script
 After all datasets of interest have been `grievous realign`-ed ...
 
 - Add and describe the flags...
 - Briefly describe the reasoning and what it does (i.e., merge reports to a composite level summary, and for case of SSF merge into one composite SSF).
 - Highlight a single file usage and then transition to a parallelizable script form
+
+Allows us to get a composite/comprehensive view...
 
 ```bash
 #! /bin/bash
