@@ -36,7 +36,7 @@ eval "echo Total Run Time/Elapsed time for Merge $grievousRealignedDir\: $(date 
 
 Note here that we chose not to employ the `--update_id` flag for our `grievous realign`-ed SSF directory. If desired, feel free to add this flag for your `grievous merge` SSF run (recall this flag does not have any effect on pvar GRIEVOUS realigned directories). 
 
-We have successfully navigated the `grievous merge` nebula and are now poised to make the hyperjump to the final step in our GRIEVOUS odyssey: [`grievous intersect`]().
+We have successfully navigated the `grievous merge` nebula and are now poised to make the hyperjump to the final step in our GRIEVOUS galactic quest: [`grievous intersect`]().
 
 
 
