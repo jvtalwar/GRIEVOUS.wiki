@@ -8,7 +8,7 @@ Given that we have three genomic datasets of interest to reorient and realign, w
 
 ## Summary Statistics:
 
-Let's begin with our summary statistics file (SSF). By starting with our SSF, this will ensure that all variants common across all datasets will be oriented in the direction of our summary statistics. For those attempting to validate or verify a reported PRS, this provides the advantage of consistent PRS bounds (i.e., max and min). Note, it is not necessary to start with summary statistics as GREIVOUS will handle changing the effect size of all reverse dataset variants.
+Let's begin with our summary statistics file (SSF). By starting with our SSF, this will ensure that all variants common across all datasets will be oriented in the direction of our summary statistics. For those attempting to validate or verify a reported PRS, this provides the advantage of consistency with reported PRS bounds (i.e., max and min). Note, it is not necessary to start with summary statistics as GREIVOUS will handle changing the effect size of all reverse dataset variants.
 
 Okay, now with the reasoning for starting with our SSF out of the way, we need to verify that our SSFs align with [GRIEVOUS' columnar expectations](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#formatting). Let's take a look at our SSF again:
 
