@@ -30,7 +30,7 @@ source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate environment in whi
 start_time=$SECONDS # track script run time (optional)
 
 basePath=~/GRIEVOUS_Tutorial/grievousRealigned 
-intersectWriteDir=~/GRIEVOUS_Tutorial/IntersectingVariants # define directory where want to write intersecting variants (ensure this directory has been created first)  
+intersectWriteDir=~/GRIEVOUS_Tutorial/IntersectingVariants # <-- define directory where want to write intersecting variants (ensure this directory has been created first)  
 
 #Unleash GRIEVOUS Intersect:
 grievous intersect --write_path $intersectWriteDir --cohorts $basePath/Utapau $basePath/MuSSFtafar $basePath/Tatooine -n AllIntersectingSNPs
