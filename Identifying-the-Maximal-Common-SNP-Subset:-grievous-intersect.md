@@ -43,6 +43,6 @@ In the above sample script, we provide the paths to each dataset's GRIEVOUS real
 
 And just like that we have restored order to the variant galaxy! Across all of our datasets, we have not only guaranteed consistent indexing and orientation for our variants, but also have identified the maximal set of all biallelic SNPs shared by these datasets. Having ensured the meticulous standardization of our data with `grievous`, you can seamlessly and confidently transition to your desired downstream tasks (e/g/. GWAS, PRS application). 
 
-More succinctly - __We've done all we can. Now the rest is up to you. May the Force be with you.__ 
+More succinctly - *We've done all we can. Now the rest is up to you. May the Force be with you.*
 
 
