@@ -13,6 +13,28 @@ grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH
  - The `--cohorts, -c` flag specifies the paths to all the datasets of interest for which you wish to identify all biallelic SNPs common to all datasets. Dataset paths (e.g. DATASET_1_PATH) correspond to (completed) GRIEVOUS realigned and merged paths, **not** the original dataset paths. Users can provide any number of (valid) dataset paths to `grievous intersect` in a space separated manner.
    - This flag is mandatory when running `grievous intersect` (otherwise how would our esteemed general know where to look and which GRIEVOUS realigned files you would like intersected).
  - `--write_path, -w` specifies the directory to which GRIEVOUS will write the output file of dataset-intersecting biallelic SNPs. This is also mandatory when running `grievous intersect`.
- - `exclude_biallelic_duplicates, -xd` is an optional filter that can be employed when running `grievous intersect`. When employed, `grievous intersect` will omit any SNPs that were duplicated in any given cohort from the output file of dataset-intersecting biallelic SNPs.
- - `--exclude_palindromic, -xp` is another optional filter that can be passed in to `grievous intersect`. When employed, `grievous intersect` will omit any palindromic SNPs from the output file of dataset-intersecting biallelic SNPs. 
- - `--out_name, -n` 
+ - `exclude_biallelic_duplicates, -xd` is an optional filter that can be employed when running `grievous intersect`. When employed, `grievous intersect` will omit any SNPs that were duplicated in any given cohort from the output file of dataset-intersecting biallelic SNPs. 
+ - `--exclude_palindromic, -xp` is another optional filter that can be passed in to `grievous intersect`. When employed, `grievous intersect` will omit any [palindromic SNPs](https://mr-dictionary.mrcieu.ac.uk/term/palindrome/) from the output file of dataset-intersecting biallelic SNPs. 
+ - `--out_name, -n` allows you to specify the name of the output file of dataset-intersecting biallelic SNPs. In the absence of this flag, GRIEVOUS will default to naming the intersection output file GRIEVOUS_Intersecting_SNPs.tsv
+
+## Intersecting Galaxies: `grievous intersect` Unleashed
+
+Okay with all of our datasets of interest having been `grievous realign`ed and `grievous merge`d, and the technical mumbo-jumbo of `grievous intersect` out of the way, we can go ahead and unleash `grievous intersect` to extract the set of biallelic SNPs found in all of our datasets.
+
+```bash
+#! /bin/bash
+# ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
+
+source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate environment in which grievous is installed
+
+start_time=$SECONDS # track script run time (optional)
+
+basePath=~/GRIEVOUS_Tutorial/grievousRealigned 
+intersectWriteDir=~/GRIEVOUS_Tutorial/IntersectingVariants # define directory where want to write intersecting variants (ensure this directory has been created first)  
+
+#Unleash GRIEVOUS Intersect:
+grievous intersect --write_path $intersectWriteDir --cohorts $basePath/Utapau $basePath/MuSSFtafar $basePath/Tatooine -n AllIntersectingSNPs
+
+elapsed=$(( SECONDS - start_time ))
+eval "echo Total Run Time/Elapsed time for GRIEVOUS Intersect: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
+```
