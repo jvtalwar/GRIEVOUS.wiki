@@ -34,7 +34,9 @@ eval "echo Total Run Time/Elapsed time for Merge $grievousRealignedDir\: $(date 
 
 ``` 
 
-Note here that we chose not to employ the `--update_id` flag for our `grievous realign`ed SSF directory. If desired, feel free to add this flag for your `grievous merge` SSF run (recall this flag does not have any effect on pvar GRIEVOUS realigned directories). 
+Note here that we chose not to employ the `--update_id` flag for our `grievous realign`-ed SSF directory. If desired, feel free to add this flag for your `grievous merge` SSF run (recall this flag does not have any effect on pvar GRIEVOUS realigned directories). Also note that upon completion of `grievous merge`, all merged chromosome-level reports can  be found in your provided `$grievousRealignedDir/Reports` directory, and for summary statistics the GRIEVOUS realigned and formatted MergedSSF.ssf can be found in your provided `$grievousRealignedDir/GRIEVOUS_Formatted` directory.
+
+
 
 We have successfully navigated the `grievous merge` nebula and are now poised to make the hyperjump to the final step in our GRIEVOUS galactic quest: [`grievous intersect`](https://github.com/jvtalwar/GRIEVOUS/wiki/Identifying-the-Maximal-Common-SNP-Subset:-grievous-intersect).
 
