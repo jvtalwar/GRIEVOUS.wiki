@@ -11,4 +11,4 @@ grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH
 [--exclude_biallelic_duplicates --exclude_palindromic --out_name FILE_NAME]
 ```
  - The `--cohorts, -c` flag specifies the paths to all the datasets of interest for which you wish to identify all biallelic SNPs common to all datasets. Dataset paths (e.g. DATASET_1_PATH) correspond to (completed) GRIEVOUS realigned and merged paths, **not** the original dataset paths. Users can provide any number of (valid) dataset paths to `grievous intersect` in a space separated manner.
-  - This flag is mandatory when running `grievous intersect` (otherwise how would our esteemed general know where to look and which grievous realigned files you would like intersected)
+   - This flag is mandatory when running `grievous intersect` (otherwise how would our esteemed general know where to look and which grievous realigned files you would like intersected)
