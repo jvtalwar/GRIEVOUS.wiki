@@ -11,4 +11,8 @@ grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH
 [--exclude_biallelic_duplicates --exclude_palindromic --out_name FILE_NAME]
 ```
  - The `--cohorts, -c` flag specifies the paths to all the datasets of interest for which you wish to identify all biallelic SNPs common to all datasets. Dataset paths (e.g. DATASET_1_PATH) correspond to (completed) GRIEVOUS realigned and merged paths, **not** the original dataset paths. Users can provide any number of (valid) dataset paths to `grievous intersect` in a space separated manner.
-   - This flag is mandatory when running `grievous intersect` (otherwise how would our esteemed general know where to look and which grievous realigned files you would like intersected)
+   - This flag is mandatory when running `grievous intersect` (otherwise how would our esteemed general know where to look and which GRIEVOUS realigned files you would like intersected).
+ - `--write_path, -w` specifies the directory to which GRIEVOUS will write the output file of dataset-intersecting biallelic SNPs. This is also mandatory when running `grievous intersect`.
+ - `exclude_biallelic_duplicates, -xd` is an optional filter that can be employed when running `grievous intersect`. When employed, `grievous intersect` will omit any SNPs that were duplicated in any given cohort from the output file of dataset-intersecting biallelic SNPs.
+ - `--exclude_palindromic, -xp` is another optional filter that can be passed in to `grievous intersect`. When employed, `grievous intersect` will omit any palindromic SNPs from the output file of dataset-intersecting biallelic SNPs. 
+ - `--out_name, -n` 
