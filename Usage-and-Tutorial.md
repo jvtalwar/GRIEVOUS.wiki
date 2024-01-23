@@ -7,7 +7,7 @@ With installation out of the way, we can proceed to usage! Here we provide an ov
  - [Variant Reorientation and Realignment: **grievous realign**](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign) 
  - [From CHR to Composite: **grievous merge**](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge)
  - [Identifying the Maximal Common SNP Subset: **grievous intersect**](https://github.com/jvtalwar/GRIEVOUS/wiki/Identifying-the-Maximal-Common-SNP-Subset:-grievous-intersect)
- - So What Do I Do Now?
+ - [There Are Others: Exploring Remaining GRIEVOUS commands](https://github.com/jvtalwar/GRIEVOUS/wiki/There-Are-Others:-Exploring-Remaining-GRIEVOUS-commands)
 
 Eager to get started and/or don't have time to peruse the documentation? A summary of all `grievous` commands can be found in your terminal with `grievous -h`. Specifically this will display all available command line options and their functions in the GRIEVOUS framework:
 
