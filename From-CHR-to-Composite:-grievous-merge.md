@@ -16,7 +16,7 @@ Having now delved into the functionality and usage of `grievous merge`, we can n
 #! /bin/bash
 # ADD JOB SCHEDULER (e.g., Slurm, SGE) PARAMS HERE IF NEEDED
 
-source activate /cellar/users/jtalwar/miniconda3/envs/Base # <-- activate the environment in which grievous is installed
+source activate ~/miniconda3/envs/GRIEVOUS_ENV # <-- activate the environment in which grievous is installed
 
 start_time=$SECONDS # track script run time (optional)
 
