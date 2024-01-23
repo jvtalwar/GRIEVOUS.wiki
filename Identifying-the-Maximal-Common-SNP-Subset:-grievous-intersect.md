@@ -38,3 +38,11 @@ grievous intersect --write_path $intersectWriteDir --cohorts $basePath/Utapau $b
 elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for GRIEVOUS Intersect: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
 ```
+
+In the above sample script, we provide the paths to each dataset's GRIEVOUS realigned and merged directory to `--cohorts` and define a location as to where GRIEVOUS should write our intersecting SNP set file with `--write_path`. We also provided an (optional) name for our file "AllIntersectingSNPs" with the `-n` flag. We did not pass in any filters with our intersection run, though if desired for your purposes, do go ahead and enact those. Upon completion you should see an AllIntersectingSNPs.tsv file(or another file name - e.g., FILE_NAME.tsv, if you provided a different name with `-n` or omitted the flag entirely) in your provided `--write_path`.
+
+And just like that we have restored order to the variant galaxy! Across all of our datasets, we have not only guaranteed consistent indexing and orientation for our variants, but also have identified the maximal set of all biallelic SNPs shared by these datasets. Having ensured the meticulous standardization of our data with `grievous`, you can seamlessly and confidently transition to your desired downstream tasks (e/g/. GWAS, PRS application). 
+
+More succinctly - __We've done all we can. Now the rest is up to you. May the Force be with you.__ 
+
+
