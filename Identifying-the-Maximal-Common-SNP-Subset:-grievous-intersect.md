@@ -6,6 +6,7 @@ Upon completion of GRIEVOUS **realignment (to the same database)** and  **mergin
 ## `grievous intersect`: Usage and Arguments 
 
 ```
-grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH --write_path  PATH_TO_WHERE_TO_WRITE_INTERSECTING_SNPs [--exclude_biallelic_duplicates --exclude_palindromic 
---out_name FILE_NAME]
+grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH 
+--write_path  PATH_TO_WHERE_TO_WRITE_INTERSECTING_SNPs [--exclude_biallelic_duplicates 
+--exclude_palindromic --out_name FILE_NAME]
 ```
