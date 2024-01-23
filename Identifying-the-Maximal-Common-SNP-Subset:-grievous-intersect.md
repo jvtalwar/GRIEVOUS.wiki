@@ -2,6 +2,7 @@ So you want to find out which (biallelic) SNPs exist across all of your datasets
 
 Upon completion of GRIEVOUS **realignment (to the same database)** and  **merging** for all your genomic datasets of interest, `grievous intersect` can be run to extract the set of biallelic SNPs common to all datasets. The `intersect` command comes equipped with specific filters users may wish to enact before extraction and proceeding to their downstream task of choice.  Let's take a gander at the command's usage to get a better sense of how we might use `grievous intersect` to identify all the biallelic SNPs that exist across our tutorial's "Outer Rim" of genomic datasets.  
 
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/GRIEVOUS_Intersect.png" width = 350></p>
 
 ## `grievous intersect`: Usage and Arguments 
 
@@ -45,4 +46,4 @@ And just like that we have restored order to the variant galaxy! Across all of o
 
 More succinctly - *We've done all we can. Now the rest is up to you. May the Force be with you.*
 
-
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/Sitting_GRIEVOUS_DALLE.png" width = 350></p>
