@@ -3,7 +3,7 @@
 
 ## Project Management:
 
-###`grievous records`:
+### `grievous records`:
 
 Lost track of which datasets have been `grievous realign`ed with a particular GRIEVOUS database? The `grievous records` command directly addresses this potential problem, providing you with comprehensive records of the paths all datasets that have been `grievous realign`ed with a particular GRIEVOUS database. 
 
@@ -19,14 +19,14 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 
 
 
-###`grievous list_dbs:
+### `grievous list_dbs:
 
 Shoot, what did I name my GRIEVOUS databases? If you find yourself 
 
-###`grievous
+### `grievous delete_database`
 
 
 ## And Then There Was One: 
 
-###`grievous general`:
+### `grievous general`:
 Freed from the shackles of data quality
