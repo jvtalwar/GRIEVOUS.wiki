@@ -48,4 +48,4 @@ grievous delete_database --database DATABASE_ALIAS
 ## And Then There Was One: 
 
 ### `grievous general`:
-Freed from the shackles of data quality
+Freed from the shackles of data quality by GRIEVOUS and don't know what to with all your unexpected free time? Perhaps, you might enjoy consulting with `grievous general`. It won't fill up all the hours of time you saved by using GRIEVOUS, but I hope you get at least a fraction of the enjoyment out of it as I had making it. 
