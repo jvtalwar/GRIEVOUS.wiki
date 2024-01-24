@@ -18,7 +18,7 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 In the context of our tutorial, the following might serve as an example:
 
 ```
-#Obain our tutorial database records for certain prime numbered chromosomes and write them to a file:
+#Obtain our tutorial database records for certain prime numbered chromosomes and write them to a file:
 grievous records -d Tutorial_Sarcoidosis --chr 3 5 7 11 13 17 19 --out ~/GRIEVOUS_Tutorial/Tutorial_Prime_Chromosome_Records.txt
 ```
 
