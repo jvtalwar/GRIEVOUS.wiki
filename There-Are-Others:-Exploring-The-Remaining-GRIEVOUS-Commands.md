@@ -19,7 +19,7 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 
 
 
-### `grievous list_dbs:
+### `grievous list_dbs`:
 
 Shoot, what did I name my GRIEVOUS databases? If you find yourself 
 
