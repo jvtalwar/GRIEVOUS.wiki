@@ -21,7 +21,16 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 
 ### `grievous list_dbs`:
 
-Shoot, what did I name my GRIEVOUS databases? If you find yourself 
+Shoot, what did I name my GRIEVOUS databases? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, upon completion of the tutorial, you should observe the following:
+
+'''
+grievous list_dbs
+
+Current grievous database aliases:
+-------------------------------------
+Tutorial_Sarcoidosis
+'''
+
 
 ### `grievous delete_database`
 
