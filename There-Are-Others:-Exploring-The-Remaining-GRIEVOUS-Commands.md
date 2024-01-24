@@ -1,1 +1,32 @@
-Existential crisis, huh? Freed from the shackles of data quality...
+"*The world is full of obvious things which nobody by any chance ever observes...*" except you of course. If you made it here, you likely noticed there are a few other GRIEVOUS commands available that we did not touch on during the walkthrough.  If you find GRIEVOUS' help for these commands (e.g., `grievous records --help`) and their descriptions  on the [Usage and Tutorial](https://github.com/jvtalwar/GRIEVOUS/wiki/Usage-and-Tutorial) page insufficient to your comprehension, here I will aim to elucidate more on their usage and purpose.
+
+
+## Project Management:
+
+###`grievous records`:
+
+Lost track of which datasets have been `grievous realign`ed with a particular GRIEVOUS database? The `grievous records` command directly addresses this potential problem, providing you with comprehensive records of the paths all datasets that have been `grievous realign`ed with a particular GRIEVOUS database. 
+
+```
+grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
+```
+
+ - `--database, -d` 
+   - Similar to `grievous realign`, if only one GRIEVOUS database exists and you fail to provide a --database DATABASE_ALIAS, GRIEVOUS will report records from your only existing GRIEVOUS database. In all other instances, the user is required to provide a --database DATABASE_ALIAS.
+
+ - `--chr, -c` is an optional parameter to subset the record report to only specific desired chromosomes. It is passed in with any desired chromosomes in a space-delimited manner. Chromosomes should be passed in to `--chr, -c` in the GRIEVOUS standard for choromosomes: {1-22, X, Y, MT}. 
+ - `--out, -o` is an optional flag 
+
+
+
+###`grievous list_dbs:
+
+Shoot, what did I name my GRIEVOUS databases? If you find yourself 
+
+###`grievous
+
+
+## And Then There Was One: 
+
+###`grievous general`:
+Freed from the shackles of data quality
