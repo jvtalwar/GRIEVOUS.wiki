@@ -5,7 +5,7 @@
 
 ### `grievous records`:
 
-Lost track of which datasets have been `grievous realign`ed with a particular GRIEVOUS database? The `grievous records` command directly addresses this potential problem, providing you with comprehensive records of the paths all datasets that have been `grievous realign`ed with a particular GRIEVOUS database. 
+Lost track of which datasets have been `grievous realign`ed with a particular GRIEVOUS database? The `grievous records` command directly addresses this potential problem, providing you with comprehensive records of the paths of all datasets that have been `grievous realign`ed with a particular GRIEVOUS database. 
 
 ```
 grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
