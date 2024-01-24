@@ -21,7 +21,7 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 
 ### `grievous list_dbs`:
 
-Shoot, what did I name my GRIEVOUS databases? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, upon completion of the tutorial, you should observe the following:
+Shoot, what did I name my GRIEVOUS databases? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, upon completion of the tutorial, you should observe the following if you enter `grievous list_dbs` into your terminal:
 
 ```
 grievous list_dbs
