@@ -10,10 +10,8 @@ Lost track of which datasets have been `grievous realign`ed with a particular GR
 ```
 grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 ```
-
  - `--database, -d` 
    - Similar to `grievous realign`, if only one GRIEVOUS database exists and you fail to provide a --database DATABASE_ALIAS, GRIEVOUS will report records from your only existing GRIEVOUS database. In all other instances, the user is required to provide a --database DATABASE_ALIAS.
-
  - `--chr, -c` is an optional parameter to subset the record report to only specific desired chromosomes. It is passed in with any desired chromosomes in a space-delimited manner. Chromosomes should be passed in to `--chr, -c` in the GRIEVOUS standard for choromosomes: {1-22, X, Y, MT}. 
  - `--out, -o` is an optional flag 
 
@@ -32,7 +30,7 @@ Tutorial_Sarcoidosis
 ```
 
 
-### `grievous delete_database`
+### `grievous delete_database`:
 
 
 ## And Then There Was One: 
