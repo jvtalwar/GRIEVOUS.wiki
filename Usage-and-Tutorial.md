@@ -1,4 +1,4 @@
-With installation out of the way, we can proceed to usage! Here we provide an overview of how `grievous` works (at a high-level) and a comprehensive tutorial on how to use it. This section can be broken down into the following including: 
+With installation out of the way, we can proceed to usage! Here we provide an overview of how `grievous` works (at a high-level) and a comprehensive tutorial on how one might use it. This exhaustive walkthrough can be broken down into the following sections: 
 
  - [The Problem: Standardizing Variant Indices and Orientation](https://github.com/jvtalwar/GRIEVOUS/wiki/The-Problem:-Standardizing-Variant-Indices-and-Orientation) 
  - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
