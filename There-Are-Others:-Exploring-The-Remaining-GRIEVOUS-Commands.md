@@ -25,7 +25,7 @@ grievous records -d Tutorial_Sarcoidosis --chr 3 5 7 11 13 17 19 --out ~/GRIEVOU
 
 ### `grievous list_dbs`:
 
-Shoot, what did I name my GRIEVOUS databases? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, upon completion of the tutorial, you should observe the following if you enter `grievous list_dbs` into your terminal:
+Shoot, what did I name my GRIEVOUS database(s)? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, after our tutorial, we observe the following after entering `grievous list_dbs` into the terminal:
 
 ```
 grievous list_dbs
@@ -35,8 +35,14 @@ Current grievous database aliases:
 Tutorial_Sarcoidosis
 ```
 
-
 ### `grievous delete_database`:
+
+Complete with your project and looking to simplify your GRIEVOUS library (i.e., collection of databases which you have defined)? You can use `grievous delete_database` to delete a specified GRIEVOUS database. **Proceed with extreme caution!!! This is a permanent operation, and your database will not be able to be recovered.** If there is any doubt as to whether you might require GRIEVOUS realignment of future datasets with GRIEVOUS standardized datasets in your current project, do not delete your database. If you do so, you will need to perform GRIEVOUS realignment and merging for all datasets with a new database, including for datasets that had already undergone this process.
+
+```
+grievous delete_database --database DATABASE_ALIAS
+```
+ - `--database, -d` takes in a user-specified string corresponding to an already created GRIEVOUS database. Unlike other GRIEVOUS commands, the user must explicitly provide the alias for the desired database to delete.
 
 
 ## And Then There Was One: 
