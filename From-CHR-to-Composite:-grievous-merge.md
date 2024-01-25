@@ -34,7 +34,7 @@ eval "echo Total Run Time/Elapsed time for Merge $grievousRealignedDir\: $(date 
 
 ``` 
 
- - Note that in the above sample script we chose not to employ the `--update_id` flag for our `grievous realign`-ed SSF directory. If desired, feel free to add this flag for your `grievous merge` SSF run (recall this flag does not have any effect on pvar GRIEVOUS realigned directories).
+ - Note that in the above sample script we chose not to employ the `--update_id` flag for our `grievous realign`ed SSF directory. If desired, feel free to add this flag for your `grievous merge` SSF run (recall this flag does not have any effect on pvar GRIEVOUS realigned directories).
 
 Upon completion of `grievous merge`, all merged chromosome-level reports can  be found in your provided `$grievousRealignedDir/Reports` directory, and for summary statistics the GRIEVOUS realigned and formatted MergedSSF.ssf can be found in your provided `$grievousRealignedDir/GRIEVOUS_Formatted` directory.  
 
