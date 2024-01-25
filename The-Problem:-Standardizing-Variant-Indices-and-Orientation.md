@@ -6,7 +6,7 @@ Uh oh, the dreaded **V** phenomenon! MAF should generally be expected to follow 
 
 <img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Opposite_Orientations.png">
 
-Certain SNPs common to both cohort 1 and cohort 2 define their reference (REF) and alternative (ALT) alleles backwards from one another, which directly affects the way allele counts are stored. For example, for the variant on chromosome (CHR) 8 at position (POS) 3846976, a count of 0 **C**s in cohort 1 equates to a count of 2 **T**s in cohort 2 in terms of the underlying genotype **TT**. Thus to ensure feature consistency between our datasets, we must reorient all divergent orientation variants to the same REF ALT allele standard.
+Certain SNPs common to both cohort 1 and cohort 2 define their reference (REF) and alternative (ALT) alleles backwards from one another, which directly affects the way allele counts are stored. For example, for the variant on chromosome (CHR) 8 at position (POS) 3846976, a count of 0 **C**s in cohort 1 equates to a count of 2 **T**s in cohort 2 in terms of the underlying genotype **TT**. To rectify this problem we must ensure feature consistency between our datasets (i.e., all datasets employ the same REF ALT orientation) by reorienting all divergent orientation variants to the same REF ALT allele standard.
 
 Okay so now (hopefully) you comprehend the importance of guaranteeing consistent variant orientation between your datasets. Orientation though is only half of the problem. We also need to worry about variant recovery.
 
