@@ -65,7 +65,7 @@ To better understand the mechanisms behind this reformatting command we refer yo
 
 ## Formatting:
 
-Okay now with preprocessing out of the way, we can discuss formatting. GRIEVOUS defines an internal standard for metadata stored by both pvars and ssfs (or in other words the columnar labels in your file). At minimum, any pvar file needs information relating to: 1) Chromosome (CHR) 2) Position (POS) 3) the dataset defined index (ID) 4) Reference Allele (REF) 5) Alternate Allele (ALT). Similarly, any ssf file requires the same 5 fields and also a 6th field: 6) Effect size (BETA).
+Okay now with preprocessing out of the way, we can discuss formatting. GRIEVOUS defines an internal standard for metadata stored by both **pvars** and **ssfs** (or in other words the columnar labels in your file). At minimum, any **pvar** file needs information relating to: 1) Chromosome (CHR) 2) Position (POS) 3) the dataset defined index (ID) 4) Reference Allele (REF) 5) Alternative Allele (ALT). Similarly, any **ssf** file requires the same 5 fields and also a 6th field: 6) Effect size (BETA).
 
 The expectation of column fields for input data for GRIEVOUS are defined above in parentheses. For convenience we list them below as well. It is not essential that all files follow the exact GRIEVOUS standard. Users are allowed to provide a mapping file that informs GRIEVOUS how to translate file specific standards to GRIEVOUS standards during `grievous realign`. Speaking of `grievous realign` I think it's just about that time! 
 
@@ -79,4 +79,4 @@ The expectation of column fields for input data for GRIEVOUS are defined above i
 | Alternate Allele  | ALT |
 | Effect Size*  | BETA  |
 
-*= required for ssf files only
+*= required for **ssf** files only
