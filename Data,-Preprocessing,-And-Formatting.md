@@ -8,7 +8,7 @@ Okay with the preamble out of the way, let's define our datasets and their paths
  2) Genotype Dataset 1 (**Tatooine**): `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Tatooine`
  3) Genotype Dataset 2 (**Utapau**): `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau`
 
-Notice each dataset is defined by the parent directory here, not the individual files.
+Notice each dataset is defined by the parent directory here, not the individual files. Curious as to where you can find these datasets to follow along with the tutorial? Jump on over to the [GRIEVOUS Tutorial: Datasets and Validation](https://github.com/jvtalwar/GRIEVOUS/tree/master/GRIEVOUS_Tutorial) page. 
 
 ## Preprocessing:
 
