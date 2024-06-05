@@ -5,7 +5,7 @@
    - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
    - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
    - [Data, Preprocessing, and Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
-     -[Converting VCFs to Chromosome-level PLINK2 Binaries](https://github.com/jvtalwar/GRIEVOUS/wiki/VCF-to-Chromosomal%E2%80%90Level-PLINK2-Binary-File-Format-Conversion)
+     - [Converting VCFs to Chromosome-level PLINK2 Binaries](https://github.com/jvtalwar/GRIEVOUS/wiki/VCF-to-Chromosomal%E2%80%90Level-PLINK2-Binary-File-Format-Conversion)
    - [Variant Reorientation and Realignment: grievous realign](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign)
      - [grievous realign: Usage and Arguments Explained](https://github.com/jvtalwar/GRIEVOUS/wiki/grievous-realign:-Usage-and-Arguments-Explained)
    - [From CHR to Composite: grievous merge](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge)
