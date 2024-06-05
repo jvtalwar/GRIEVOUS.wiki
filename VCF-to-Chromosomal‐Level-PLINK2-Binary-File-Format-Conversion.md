@@ -16,5 +16,5 @@ done
 $plink2 --vcf $vcfPath --chr x --make-pgen --out $newPath/chrX
 ```
 
-For other file-formats (i.e., non-VCFs), you will likely need to update `plink2`--vcf` flag with your desired file format flag, but the conversion should more or less follow the above format.
- - Specifically, employing the `--make-pgen` flag will convert your file-type to the `grievous` expected [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen), and the `--chr` flag will ensure your output files are partitioned at the chromosome-level resolution
+For other file-formats (i.e., non-VCFs), you will likely need to update `plink2 --vcf` flag with your desired file format flag, but the conversion should more or less follow the above format.
+ - Specifically, employing the `--make-pgen` flag will convert your file-type to the `grievous` expected [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen), and the `--chr` flag will ensure your output files are partitioned at the chromosome-level resolution.
