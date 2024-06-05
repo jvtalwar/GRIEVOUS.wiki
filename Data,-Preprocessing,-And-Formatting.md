@@ -9,7 +9,7 @@ Okay with the preamble out of the way, let's define our datasets and their paths
  3) Genotype Dataset 2 (**Utapau**): `~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau`
 
 Notice each dataset is defined by the parent directory here, not the individual files. Curious as to where you can find these datasets to follow along with the tutorial? Jump on over to the [GRIEVOUS Tutorial: Datasets and Validation](https://github.com/jvtalwar/GRIEVOUS/tree/master/GRIEVOUS_Tutorial) page. 
- - **Note**: If you are following along with the provided tutorial data, you can skip these preprocessing steps (as we have already performed them for you). However, we still strongly recommend going through this section so you are familiar with the necessary preprocessing steps before running `grievous` on your specific genomic dataset. 
+ - **Note**: If you are following along with the provided tutorial data, you can skip the following preprocessing steps (as we have already performed them for you). However, we still strongly recommend going through this section so you are familiar with the necessary preprocessing steps before running `grievous` on your specific genomic dataset. 
 
 ## Preprocessing:
 
