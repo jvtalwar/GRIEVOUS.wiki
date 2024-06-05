@@ -1,4 +1,4 @@
-To convert a composite (i.e., full-dataset) VCF to the `grievous` expected PLINK2 binary file format, you may find the following script helpful:
+To convert a composite (i.e., full-dataset) VCF to the `grievous` expected [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen), you may find the following script helpful:
 
 ```bash
 #! /bin/bash
