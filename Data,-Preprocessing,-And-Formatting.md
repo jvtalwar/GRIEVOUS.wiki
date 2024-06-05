@@ -30,7 +30,8 @@ Okay now with our datasets and paths defined we need to ensure two things. First
  2) Genotype Dataset 1 (**Tatooine**) and Genotype Dataset 2 (**Utapau**):
 <p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GenoFilesOrganization.png"></p>
 
-  - Both genotype datasets should be stored in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and are defined at a chromosome-level resolution, as shown above. Similar to **ssfs**, it is required that the chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your **pvar** files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we suggest you consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
+  - Both genotype datasets should be stored in the [PLINK2 binary file format](https://www.cog-genomics.org/plink/2.0/input#pgen) (i.e., pgen, pvar, and psam) and defined at a chromosome-level resolution, as shown above. Similar to **ssfs**, it is required that the chromosomal index must be in the set of {1-22, X, Y, MT}. You can usually check this in your **pvar** files by examining the `#CHROM` column. If your genotype files are not at the correct resolution or file format, we suggest you consult the [PLINK2 documentation](https://www.cog-genomics.org/plink/2.0/data#make_pgen), which covers almost any and all manners of file conversions and splits. 
+    - Have a VCF and don't know how to convert it to the `grievous` expected PLINK2 binary file format above? There's a [page]() for that!
     - Don't know where to look? Well for chromosome-level resolution, you may find the `--chr` flag helpful.
     - Similarly for PLINK2 binary conversion you likely will find the `--make-pgen` flag suits your purpose.
 
