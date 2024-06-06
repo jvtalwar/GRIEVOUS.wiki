@@ -1,4 +1,4 @@
-So how do we get about the insidious problem of guaranteeing consistent feature indexing and orientation across our datasets? Well, as you're studiously, conscientiously perusing the GRIEVOUS documentation archives, I'll bet you can guess (...if not, fine I'll tell you, though I'm not happy about it. You use GRIEVOUS!). But how does GRIEVOUS work? Let's take a look under the hood.  
+So how do we get about the insidious problem of guaranteeing consistent feature indexing and orientation across our datasets? You use GRIEVOUS! But how does GRIEVOUS work? Let's take a look under the hood.  
 
 ## GRIEVOUS: The Database
 
