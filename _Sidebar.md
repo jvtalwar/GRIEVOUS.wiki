@@ -3,7 +3,7 @@
  - [Usage and Tutorial](https://github.com/jvtalwar/GRIEVOUS/wiki/Usage-and-Tutorial)
    - [The Problem: Standardizing Variant Indices and Orientation](https://github.com/jvtalwar/GRIEVOUS/wiki/The-Problem:-Standardizing-Variant-Indices-and-Orientation) 
    - [GRIEVOUS: Methodology](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-Methodology)
-   - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
+   - [Tutorial Overview](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview)
    - [Data, Preprocessing, and Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
      - [Converting VCFs to Chromosome-level PLINK2 Binaries](https://github.com/jvtalwar/GRIEVOUS/wiki/VCF-to-Chromosomal%E2%80%90Level-PLINK2-Binary-File-Format-Conversion)
    - [Variant Reorientation and Realignment: grievous realign](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign)
