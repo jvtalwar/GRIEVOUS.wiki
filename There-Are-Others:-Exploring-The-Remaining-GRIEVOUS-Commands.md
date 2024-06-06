@@ -13,7 +13,7 @@ grievous records --database DATABASE_ALIAS [--chr N N+1 --out FILE_OUTPUT_PATH]
 ```
  - `--database, -d` takes in a user-specified string corresponding to an already created GRIEVOUS database. For example, in our tutorial we defined our database during `grievous realign` as `Tutorial_Sarcoidosis`, which if desired (i.e., this is the database for which you would like to access GRIEVOUS' records) can be passed in here with `--database Tutorial_Sarcoidosis`. 
    - Similar to `grievous realign`, if only one GRIEVOUS database exists and you fail to provide a `--database DATABASE_ALIAS`, GRIEVOUS will report records from your only existing GRIEVOUS database. In all other instances, the user is required to provide a `--database DATABASE_ALIAS`.
- - `--chr, -c` is an optional parameter to subset the record report to only specific desired chromosomes. It is passed in with any desired chromosomes in a space-delimited manner. Chromosomes should be passed in to `--chr, -c` in the GRIEVOUS standard for choromosomes: {1-22, X, Y, MT}. 
+ - `--chr, -c` is an optional parameter to subset the record report to only specific desired chromosomes. It is passed in with any desired chromosomes in a space-delimited manner. Chromosomes should be passed in to `--chr, -c` in the GRIEVOUS standard for chromosomes: {1-22, X, Y, MT}. 
  - `--out, -o` is an optional flag that will write the specified records (as defined by you with the `--database` and `--chr` flags) to an output file at FILE_OUTPUT_PATH (replace this with a defined valid path...), as opposed to the console/terminal.
 
 In the context of our tutorial, the following might serve as an example:
