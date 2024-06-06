@@ -1,8 +1,8 @@
 With installation out of the way, we can proceed to usage! Here we provide an overview of how `grievous` works (at a high-level) and a comprehensive tutorial on how one might use it. This extensive walkthrough can be broken down into the following sections: 
 
  - [The Problem: Standardizing Variant Indices and Orientation](https://github.com/jvtalwar/GRIEVOUS/wiki/The-Problem:-Standardizing-Variant-Indices-and-Orientation) 
- - [GRIEVOUS: The Method Behind The Madness](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-The-Method-Behind-The-Madness)
- - [Tutorial Overview: SNP Lords Are Our Speciality](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
+ - [GRIEVOUS: Methodology](https://github.com/jvtalwar/GRIEVOUS/wiki/GRIEVOUS:-Methodology)
+ - [Tutorial Overview](https://github.com/jvtalwar/GRIEVOUS/wiki/Tutorial-Overview:-SNP-Lords-Are-Our-Speciality)
  - [Data, Preprocessing, And Formatting](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting)
  - [Variant Reorientation and Realignment: **grievous realign**](https://github.com/jvtalwar/GRIEVOUS/wiki/Variant-Reorientation-and-Realignment:-grievous-realign) 
  - [From CHR to Composite: **grievous merge**](https://github.com/jvtalwar/GRIEVOUS/wiki/From-CHR-to-Composite:-grievous-merge)
