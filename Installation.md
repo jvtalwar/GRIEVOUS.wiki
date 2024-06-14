@@ -6,7 +6,7 @@ When it comes to installations, I ascribe to the philosophy that less is more. `
 
 ### Developmental Installation
 
-Looking to expand GRIEVOUS' capabilities and join the dark side? Perhaps the latest GitHub version might pique your interest. 
+Looking to expand GRIEVOUS' capabilities (and join the dark side)? Perhaps the latest GitHub version might pique your interest. 
 
 ```
 git clone https://github.com/jvtalwar/GRIEVOUS
