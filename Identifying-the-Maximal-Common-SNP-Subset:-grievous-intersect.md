@@ -18,7 +18,7 @@ grievous intersect --cohorts DATASET_1_PATH DATASET_2_PATH ... DATASET_N_PATH
 
 ## Intersecting Galaxies: `grievous intersect` Unleashed
 
-Okay with all of our datasets of interest having been `grievous realign`ed and `grievous merge`d, and the technical mumbo-jumbo of `grievous intersect` out of the way, we can go ahead and unleash `grievous intersect` to extract the set of biallelic SNPs found in all of our datasets.
+Okay with all of our datasets of interest having been `grievous realign`ed and `grievous merge`d (and the technical mumbo-jumbo of `grievous intersect` out of the way) we can go ahead and unleash `grievous intersect` to extract the set of biallelic SNPs found in all of our datasets.
 
 ```bash
 #! /bin/bash
@@ -38,8 +38,9 @@ elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for GRIEVOUS Intersect: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
 ```
 
-In the above sample script, we provide the paths to each dataset's GRIEVOUS realigned and merged directory to `--cohorts` and define a location as to where GRIEVOUS should write our intersecting SNP set file with `--write_path`. We also provided an (optional) name for our file "AllIntersectingSNPs" with the `-n` flag. We did not pass in any filters with our intersection run, though if desired for your purposes, do go ahead and enact those. Upon completion you should see an AllIntersectingSNPs.tsv file (or another file name - e.g., FILE_NAME.tsv, if you provided a different name with `-n` or omitted the flag entirely) in your provided `--write_path`.
- - **Note:** If you followed along with the provided tutorial data, and want to confirm the accuracy your `grievous` run, go ahead and run the `validate_tutorial.py` evaluation script provided [here](https://github.com/jvtalwar/GRIEVOUS/tree/master/GRIEVOUS_Tutorial#validating-your-grievous-tutorial-output). 
+In the above sample script, we provide the paths to each dataset's GRIEVOUS realigned and merged directory to `--cohorts` and define a location as to where GRIEVOUS should write our intersecting SNP set file with `--write_path`. We also provided an (optional) name for our file "AllIntersectingSNPs" with the `-n` flag. We did not pass in any filters with our intersection run, though if desired for your purposes, do go ahead and enact those. Upon completion you should see an AllIntersectingSNPs.tsv file (or another file name - e.g., FILE_NAME.tsv, if you provided a different name with `-n` or omitted the flag entirely) in your provided `--write_path`. 
+ - **Note 1:** If you followed along with the provided tutorial data, and want to confirm the accuracy your `grievous` run, go ahead and run the `validate_tutorial.py` evaluation script provided [here](https://github.com/jvtalwar/GRIEVOUS/tree/master/GRIEVOUS_Tutorial#validating-your-grievous-tutorial-output). 
+ - **Note 2:**: The intersecting SNP set file generated with `grievous intersect` is compatible with PLINK2's [--extract](https://www.cog-genomics.org/plink/2.0/filter#variant), if desired for your downstream task of interest.
 
 And just like that we have restored order to the variant galaxy! Across all of our datasets, we have not only guaranteed consistent indexing and orientation for our variants, but also have identified the maximal set of all biallelic SNPs shared by these datasets. Having ensured the meticulous standardization of our data with `grievous`, you can seamlessly and confidently transition to your desired downstream tasks (e.g., GWAS, PRS application). 
 
