@@ -123,8 +123,9 @@ currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
 currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/Utapau/chr$currentChrom.pvar # <-- define chromosomal-level pvar to be grievous realigned 
 writePath=~/GRIEVOUS_Tutorial/grievousRealigned/Utapau # <-- define write path directory (ensure this directory has been created first) 
 mappingFile=~/GRIEVOUS_Tutorial/pvarMapping.txt # <-- define a mapping file that 'translates' current divergent columns to the grievous standard (if needed)
+datasetAssembly=hg_imaginary # <-- define our dataset's genome assembly
 
-grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all -c "##" 
+grievous realign --file $currentFile --assembly $datasetAssembly --database $database -w $writePath --mapping $mappingFile --verbose --return_all -c "##" 
 
 elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
