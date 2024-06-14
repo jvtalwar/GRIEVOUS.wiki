@@ -23,14 +23,14 @@ grievous records -d Tutorial_Sarcoidosis --chr 3 5 7 11 13 17 19 --out ~/GRIEVOU
 
 ### `grievous list_dbs`:
 
-Shoot, what did I name my GRIEVOUS database(s)? If you find yourself confronting this confounding question, call on `grievous list_dbs` to ameliorate your confusion. For example, after our tutorial, we observe the following after entering `grievous list_dbs` into the terminal:
+If you ever forget the names of your grievous databases or the genome assemblies they use, you can use `grievous list_dbs` to clear up any confusion. For example, after our tutorial, we observe the following after entering `grievous list_dbs` into the terminal:
 
 ```
 grievous list_dbs
 
 Current grievous database aliases:
 -------------------------------------
-Tutorial_Sarcoidosis
+Tutorial_Sarcoidosis --> Assembly: hg_imaginary
 ```
 
 ### `grievous delete_database`:
