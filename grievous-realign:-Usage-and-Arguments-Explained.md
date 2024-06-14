@@ -1,5 +1,5 @@
 ```
-grievous realign --file GENOMIC_FILE [--database DATABASE_ALIAS --file_type {pvar, ssf} --write_path DIRECTORY_TO_WRITE_FILES
+grievous realign --file GENOMIC_FILE --assembly GENOME_ASSEMBLY [--database DATABASE_ALIAS --file_type {pvar, ssf} --write_path DIRECTORY_TO_WRITE_FILES
 --mapping MAPPING_FILE --comment_characters "##" ! --verbose --return_all
 --shutoff_db_update]
 ```
