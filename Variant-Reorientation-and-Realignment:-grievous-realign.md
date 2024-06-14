@@ -41,8 +41,9 @@ currentChrom=${chroms[$SLURM_ARRAY_TASK_ID - 1]}
 currentFile=~/GRIEVOUS_Tutorial/Datasets/Sarcoidosis/MuSSFtafar/chr$currentChrom.ssf # <-- define chromosomal-level SSF to be grievous realigned  
 writePath=~/GRIEVOUS_Tutorial/grievousRealigned/MuSSFtafar # <-- define write path directory (ensure this directory has been created first) 
 mappingFile=~/GRIEVOUS_Tutorial/ssfMapping.txt # <-- define our mapping file that 'translates' current divergent columns to the grievous standard (if needed)
+datasetAssembly=hg_imaginary
 
-grievous realign --file $currentFile --database $database -w $writePath --mapping $mappingFile --verbose --return_all
+grievous realign --file $currentFile --assembly $datasetAssembly --database $database -w $writePath --mapping $mappingFile --verbose --return_all
 
 elapsed=$(( SECONDS - start_time ))
 eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$elapsed" +'$((%s/3600/24)) days %H hr %M min %S sec')"
@@ -50,9 +51,12 @@ eval "echo Total Run Time/Elapsed time for CHR $currentChrom\: $(date -ud "@$ela
 
 Some key points to note:
 1.  We defined a GRIEVOUS database with the name `Tutorial_Sarcoidosis`. As mentioned previously, GRIEVOUS allows for the creation for multiple databases, and to do so we simply provide a new name (i.e., an alias not currently registered in the GRIEVOUS library of databases) with the `--database` flag. After creating a database with a dataset's `grievous realign` run, all future datasets, for which we would like to ensure variant indexing and orientation consistency, should employ the same database. In the case of our tutorial, that means both of our genotype datasets will employ the same database as defined here.
-2.  Observe that we didn't pass in `--file-type ssf` here (though we could have if we desired). As our file ended with a .ssf extension, GRIEVOUS was able to automatically proceed. However, if your SSF files do not have this extension, ensure then that you pass in `--file-type ssf` when running `grievous realign`
-3.  We are running `grievous realign` in verbose mode. This is recommended as it will provide a detailed log of your `grievous realign` run.
-4.  We are also employing the `--return_all` flag. This will ensure that the full SSF is returned, as opposed to the GRIEVOUS dataset standard subset. Note that any column information outside of the GRIEVOUS dataset standard subset (e.g., MAF) dependent on allele orientation may be incorrect upon realignment for flipped alleles and is on the user to correct upon completion of `grievous realign`.  
+2.  We specified our tutorial dataset's genome assembly as `hg_imaginary`. Recall from our [preprocessing section](https://github.com/jvtalwar/GRIEVOUS/wiki/Data,-Preprocessing,-And-Formatting#ensure-genome-assembly-consistency) that all datasets of interest must employ the same reference assembly. For the sake of our tuto 
+  - If you are following along with our tutorial, using the tutorial datasets, all datasets can proceed with the specified imaginary assembly of `hg_imaginary`. 
+  - If you are following along with the tutorial, but are using own data, **replace** `hg_imaginary` with the actual genome assembly for **each** dataset of interest (e.g., hg19 or GRCh38), including in following `grievous realign` steps.
+3.  Observe that we didn't pass in `--file-type ssf` here (though we could have if we desired). As our file ended with a .ssf extension, GRIEVOUS was able to automatically proceed. However, if your SSF files do not have this extension, ensure then that you pass in `--file-type ssf` when running `grievous realign`
+4.  We are running `grievous realign` in verbose mode. This is recommended as it will provide a detailed log of your `grievous realign` run.
+5.  We are also employing the `--return_all` flag. This will ensure that the full SSF is returned, as opposed to the GRIEVOUS dataset standard subset. Note that any column information outside of the GRIEVOUS dataset standard subset (e.g., MAF) dependent on allele orientation may be incorrect upon realignment for flipped alleles and is on the user to correct upon completion of `grievous realign`.  
     * As this is the first dataset we are aligning though to a new GRIEVOUS database, we do not need to worry about this. All variants will be added in their dataset orientation.
 
 ## Genotype Datasets:
