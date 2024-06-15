@@ -46,4 +46,4 @@ And just like that we have restored order to the variant galaxy! Across all of o
 
 More succinctly - *We've done all we can. Now the rest is up to you. May the Force be with you.*
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/Sitting_GRIEVOUS_DALLE.png" width = 350></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/GRIEVOUS Red Blade Logo.png" width = 350></p>
