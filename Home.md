@@ -11,4 +11,4 @@ Welcome to the documentation and tutorial for `grievous`!  Here you will find ev
  - If you are lost perhaps looking to your right (or below if on mobile) would be helpful... 
 
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/Sitting_GRIEVOUS_DALLE.png" width = 350></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Logos/GRIEVOUS Red Blade Logo.png" width = 350></p>
