@@ -2,7 +2,7 @@ Welcome to the GRIEVOUS tutorial! Here we aim to guide you through how to use GR
 
 ## GRIEVOUS: At A Glance
 
-There is a trilogy of key commands needed to identify, orient, format, and extract all biallelic SNPs that exist across all datasets of interest:
+There is a trilogy of key commands needed to identify, orient (REF/ALT - not strand), format, and extract all biallelic SNPs that exist across all datasets of interest:
  - `grievous realign`
  - `grievous merge`
  - `grievous intersect`
