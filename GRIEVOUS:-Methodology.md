@@ -10,7 +10,7 @@ GRIEVOUS operates on a flexible internal database, backed by a GRIEVOUS indexing
 
 Imagine, if you will, the GRIEVOUS database as a variant Rosetta Stone. For each dataset you wish to align, we must demystify its unique indexing and orientation language and subsequently translate it to our standardized language. The GRIEVOUS database is the medium by which we achieve this. For each dataset, prior to updating the database with all novel biallelic SNPs, we construct forward and reverse GRIEVOUS indices for all biallelic SNP candidates in our dataset. We then can query the database and ask whether a SNP exists and if so, if it conforms to the database orientation, or if it exists in the reverse orientation. All SNPs that exist in the GRIEVOUS database reverse orientation must be reoriented, as they diverge from the orientation of all prior GRIEVOUS aligned datasets. 
 
-<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/Grievous_Orient_01.png" width = 560></p>
+<p align="center"><img src="https://github.com/jvtalwar/GRIEVOUS/blob/master/imgs/GRIEVOUS_Register.png" width = 560></p>
 
 Note the final step, _Validate Variant Not In Database_. For all novel SNPs (i.e., those SNPs that do not exist in the GRIEVOUS database in either the forward or the reverse orientation), we must assert that they do not exist in the database by CHR and POS. If any do, then we must necessarily remove them from both our dataset biallelic SNP set and novel biallelic set before database addition. Why? Well in such a case we have datasets for which SNPs are reporting different alleles, and thus fundamentally different information. For example:
                  
